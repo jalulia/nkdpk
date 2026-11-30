@@ -22,3 +22,9 @@ From the repository root, run `python3 -m http.server 8765 --bind 127.0.0.1`, th
 ## Checks
 
 Run `node --test tests/library.test.mjs` for selection ordering, filtering, JSON round trips and source-hash checks. Browser QA should cover search, filtering, selection persistence, reordering, notes, import/export and landscape PDF output at desktop and mobile widths.
+
+## Permanent archive
+
+The November 30 selection of 126 pieces is recorded in `data/library-archive.json`. Those IDs, hashes and source aliases are removed from the public catalog during every build. Historical files remain in dated source snapshots. Importing an old selection cannot bring hidden pieces back.
+
+[Documents & uploads](../hub/) accepts PDFs, HTML studies and presentation files through owner access.

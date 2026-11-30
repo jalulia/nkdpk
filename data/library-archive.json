@@ -1,0 +1,1251 @@
+{
+  "schema": "nkdpk-library-archive-v1",
+  "updatedAt": "2026-11-30",
+  "selectionVersion": "2026-11-30-v01",
+  "selectionExportedAt": "2026-11-30T22:44:47.177Z",
+  "reason": "User selected these pieces to archive permanently from the hosted master library. Preserve source originals and prior snapshots.",
+  "matching": "Exclude any image matching a recorded ID, SHA-256, or source alias. Applies before public catalog serialization.",
+  "entries": [
+    {
+      "id": "A002",
+      "sha256": "ec74071a8b98c407a2f9ba3be7bcff35b5fafc17772489ee18d64c0a1956c7bc",
+      "title": "Script identity and editorial study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A002.png",
+        "workspace/generated_images/exec-43f25feb-dd02-449e-b8cd-a955bf648556.png"
+      ],
+      "selectionOrder": 1
+    },
+    {
+      "id": "A008",
+      "sha256": "4f3e12458e5488e199a83659c9d26434581c8aac1d14a3910985f49dcb2d70cc",
+      "title": "Script campaign",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A008.png",
+        "workspace/generated_images/exec-87d94336-8935-4b5b-b5a5-e97a07d535d5.png"
+      ],
+      "selectionOrder": 2
+    },
+    {
+      "id": "A011",
+      "sha256": "120b633e74d2ff7bf744124ef45f9ba9be294db8ff13fbb2f4110cfc79355de9",
+      "title": "Spoon image web study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A011.png",
+        "workspace/generated_images/exec-991437ea-4132-49fc-a1ed-a84113ede24f.png"
+      ],
+      "selectionOrder": 3
+    },
+    {
+      "id": "A009",
+      "sha256": "8e2419e749b2613c43a1bbb612ebab6c3ec5c8471f8582e71a16a205ac3fcbfb",
+      "title": "Script drawer carton",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A009.png",
+        "workspace/generated_images/exec-92f9abbc-7829-4fa2-9d99-c6d45fd6fcd0.png"
+      ],
+      "selectionOrder": 4
+    },
+    {
+      "id": "A012",
+      "sha256": "d89821f9c29efa967d2f5a7816a85684b373050abb1c30884d9ec7224b9bbb08",
+      "title": "Script drawer carton variation",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A012.png",
+        "workspace/generated_images/exec-a5ffe831-1618-486e-9bb9-17dcacc83f9e.png"
+      ],
+      "selectionOrder": 5
+    },
+    {
+      "id": "A016",
+      "sha256": "64b241e2754a05d5803338f11402c161ccba4e1ddb8fc9d07ec2ccfa25ecf17e",
+      "title": "Type and pack: Gosh",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A016.png",
+        "workspace/generated_images/exec-b2120a9a-eeb7-4278-862a-8be91075d170.png"
+      ],
+      "selectionOrder": 6
+    },
+    {
+      "id": "A018",
+      "sha256": "78a167a2cdd7e36de81fbeeb8c87666d13fe78d9edc9a01c80c35e1f6f4493e4",
+      "title": "Script web study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A018.png",
+        "workspace/generated_images/exec-c50a4cbe-ba50-4098-9326-c72fc30772d5.png"
+      ],
+      "selectionOrder": 7
+    },
+    {
+      "id": "A020",
+      "sha256": "350b6186bf3c4a5bf191387f0b74102367056083a97a5a0ab6a075372e209265",
+      "title": "Type and pack: Gosh alternate",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A020.png",
+        "workspace/generated_images/exec-e03d26f4-cae5-4f08-9d44-c8aef4ab976b.png"
+      ],
+      "selectionOrder": 8
+    },
+    {
+      "id": "A017",
+      "sha256": "2544f89bce59d6c7d133ec0198cd126591393da834fc0e4468db26355351bd1b",
+      "title": "Spoon image posters",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A017.png",
+        "workspace/generated_images/exec-bcc629eb-7662-4d33-ae21-8696379bb0ac.png"
+      ],
+      "selectionOrder": 9
+    },
+    {
+      "id": "A021",
+      "sha256": "398ee6bb9ed68935d1d90de0ce049baacccc8b3b4322a5f4d864d03a8d8404a6",
+      "title": "Spoon image carton",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A021.png",
+        "workspace/generated_images/exec-e2e22a96-13b1-4d53-9278-36822b2c90f5.png"
+      ],
+      "selectionOrder": 10
+    },
+    {
+      "id": "A023",
+      "sha256": "cb40f90af3b9dc11d63d470c56db7fdbe5d6e5177f5bd04f208864c6aea656c6",
+      "title": "Spoon image editorial",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A023.png",
+        "workspace/generated_images/exec-f5e4c968-38a2-4a5f-8cc6-0ae71d2bcaaa.png"
+      ],
+      "selectionOrder": 11
+    },
+    {
+      "id": "A106",
+      "sha256": "1a6b1f1443514dd6f10270515fe5740fdfab46635abc2e6a41a39fccfb18c2f0",
+      "title": "Soft serif, outlined and tilted / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A106.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-gosh-1.png",
+        "github/assets/board-read/names-v06/n-gosh-1.png"
+      ],
+      "selectionOrder": 12
+    },
+    {
+      "id": "A107",
+      "sha256": "302672905d1cc1c88905bd8e7a11f54ea5de12d92a97ac0d8582f8359449907b",
+      "title": "Soft serif, outlined and tilted / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-gosh-01-outlined.svg"
+      ],
+      "selectionOrder": 13
+    },
+    {
+      "id": "A028",
+      "sha256": "bab92a86e59a8816abc56725c6a1a65794b0bc999ef942521a63b3b5bd18d967",
+      "title": "Lowercase club carton and editorial",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A028.png",
+        "workspace/generated_images/exec-2ea33bd9-f356-48ce-ad35-c28532397caa.png"
+      ],
+      "selectionOrder": 14
+    },
+    {
+      "id": "A025",
+      "sha256": "5fac2525b2accbb69acf74c3f046247adf7b62477ff86618777c48078bb3b50e",
+      "title": "SSC monogram web study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A025.png",
+        "workspace/generated_images/exec-14824846-c353-48d7-8ac4-298f66e12320.png"
+      ],
+      "selectionOrder": 15
+    },
+    {
+      "id": "A034",
+      "sha256": "913d4b84f9c653d21afbc3696c99bd1fd953356cd82523ea78624813dd0f9678",
+      "title": "Club ingredient drawing and spoon",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A034.png",
+        "workspace/generated_images/exec-7a1f678d-ee24-4795-b529-06f5d7c62918.png"
+      ],
+      "selectionOrder": 16
+    },
+    {
+      "id": "A036",
+      "sha256": "17e37750fa533616c94ce42a564a6b2a8ae7582d4a7751dfb35e48eefe6f0f3d",
+      "title": "Lowercase club carton variation",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A036.png",
+        "workspace/generated_images/exec-a1618b89-1722-4701-b986-27eb3d93d450.png"
+      ],
+      "selectionOrder": 17
+    },
+    {
+      "id": "A031",
+      "sha256": "e0da1b422475732f858b2cc9e8572a4a3472a15108da32c17939c0a7b785bc0b",
+      "title": "Monogram campaign",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A031.png",
+        "workspace/generated_images/exec-64e9ccbb-1636-4df3-b37b-f9c13a40c5e5.png"
+      ],
+      "selectionOrder": 18
+    },
+    {
+      "id": "A032",
+      "sha256": "25b199abd1c994ae72e74322ea8ad47889233095629eac16557c20b983fe89a5",
+      "title": "Lowercase club carton",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A032.png",
+        "workspace/generated_images/exec-6d339fa2-b29f-43f2-ae66-032aa2af1a28.png"
+      ],
+      "selectionOrder": 19
+    },
+    {
+      "id": "A039",
+      "sha256": "6c59ee1074d5eb5aa8bf617da7139e0c4687223bc24b45d1deedbbe55db2b19d",
+      "title": "Monogram bag pair",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A039.png",
+        "workspace/generated_images/exec-ec5f0c30-2929-46da-aaa6-9d29c4b63d34.png"
+      ],
+      "selectionOrder": 20
+    },
+    {
+      "id": "A040",
+      "sha256": "16edf95ba386f976f63001f8d387f5f72da967b466026cb8990ce79469ec73d3",
+      "title": "Monogram posters",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A040.png",
+        "workspace/generated_images/exec-ede41ddf-2211-411f-9236-575307ee5e7d.png"
+      ],
+      "selectionOrder": 21
+    },
+    {
+      "id": "A037",
+      "sha256": "c68137052c49e70fccdd65fadefbcac259ea6e444b42245fc72decd03793f43f",
+      "title": "Lowercase club web study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A037.png",
+        "workspace/generated_images/exec-bb965db7-a997-4029-a75f-925ed4a4fa09.png"
+      ],
+      "selectionOrder": 22
+    },
+    {
+      "id": "A128",
+      "sha256": "8e44f8fad93b8f10bb9121fb4bbe601df7d397cd1461abedc9c0062e4fc7ced5",
+      "title": "One-ink notice / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A128.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-secret-supper-club-2.png",
+        "github/assets/board-read/names-v06/n-secret-supper-club-2.png"
+      ],
+      "selectionOrder": 23
+    },
+    {
+      "id": "A129",
+      "sha256": "a300e3a943dceff79d9f0484ac5ec59549d8fa2bc8d7a40ca6c13fe56f37e23b",
+      "title": "One-ink notice / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-secret-supper-club-02-outlined.svg"
+      ],
+      "selectionOrder": 24
+    },
+    {
+      "id": "A044",
+      "sha256": "f716d93ea5d7a1717e960fb54ed425bb234d4e6c42ba8da271c5caca196cd946",
+      "title": "Type and pack: Hot Mess alternate",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A044.png",
+        "workspace/generated_images/exec-70fd7e12-3c1c-4fad-bcff-454087adc0ba.png"
+      ],
+      "selectionOrder": 25
+    },
+    {
+      "id": "A048",
+      "sha256": "5f8ffb12bc2bd3cda4a297fc3a116c457a78ef02a784d9233016980e3b12a3fb",
+      "title": "Type and pack: Hot Mess variation",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A048.png",
+        "workspace/generated_images/exec-a0d25ccc-45cb-4343-9109-9f98be47066e.png"
+      ],
+      "selectionOrder": 26
+    },
+    {
+      "id": "A047",
+      "sha256": "edb85c88ba898b17da2be7a1068564321040f11f97e9c1c5b4712c62b47e5f15",
+      "title": "Type study: Hot Mess",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A047.png",
+        "workspace/generated_images/exec-84ed26a8-5e2f-4f29-91b9-f8bc5d182d8a.png"
+      ],
+      "selectionOrder": 27
+    },
+    {
+      "id": "A134",
+      "sha256": "0ae8dc94efabfb9b23b12abed0fbf4c4de569597edfd60e1ebc9cea82c19393d",
+      "title": "Vertical wordmark over a photograph / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A134.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-hot-mess-1.png",
+        "github/assets/board-read/names-v06/n-hot-mess-1.png"
+      ],
+      "selectionOrder": 28
+    },
+    {
+      "id": "A135",
+      "sha256": "c72cc8d7f678a15cbf89c9a31149b9b16218d1f3e5892674cce9c1c66064a94d",
+      "title": "Vertical wordmark over a photograph / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-hot-mess-01-outlined.svg"
+      ],
+      "selectionOrder": 29
+    },
+    {
+      "id": "A136",
+      "sha256": "cd7fff882c998be9350d77daed9cb64e233c7117e4fd09f1dc77ac4fb30ea6a4",
+      "title": "Warped letters, tone on tone / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A136.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-hot-mess-2.png",
+        "github/assets/board-read/names-v06/n-hot-mess-2.png"
+      ],
+      "selectionOrder": 30
+    },
+    {
+      "id": "A051",
+      "sha256": "7cb4b4c557733c118575c98e4b79246d4ef72f7d87eef1f549f81486e7a416bc",
+      "title": "Type and pack: Heatnik",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A051.png",
+        "workspace/generated_images/exec-495079e4-25f0-4128-8527-ae05124cb001.png"
+      ],
+      "selectionOrder": 31
+    },
+    {
+      "id": "A137",
+      "sha256": "bdac71fe486a114a2418a5b4f283b93766f98040f0467f23ef4eb7fa5b3c1842",
+      "title": "Warped letters, tone on tone / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-hot-mess-02-outlined.svg"
+      ],
+      "selectionOrder": 32
+    },
+    {
+      "id": "A055",
+      "sha256": "058104ac55500f4ea82b221983b005543d6d793e7b650389b82dc9c29e390beb",
+      "title": "Heatnik presentation box revised",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A055.png",
+        "workspace/generated_images/exec-cf3182ff-1f4e-4bcc-aec9-5472f81aa82e.png"
+      ],
+      "selectionOrder": 33
+    },
+    {
+      "id": "A056",
+      "sha256": "374d3570c7454d171a89f3ace43d19c36a8b7dca9f0f0f38476f64c849ef48b5",
+      "title": "Type and pack: Heatnik variation",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A056.png",
+        "workspace/generated_images/exec-d009417e-a662-4236-9725-b8c9d730b2da.png"
+      ],
+      "selectionOrder": 34
+    },
+    {
+      "id": "A089",
+      "sha256": "ce25a825804e32c87391c81b3256dfc149561c361309e36d4238d0ec2cc0d197",
+      "title": "On the canteen counter",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A089.jpg"
+      ],
+      "selectionOrder": 35
+    },
+    {
+      "id": "A092",
+      "sha256": "518e81ba355942e07f2d383f053db9a5d06bcb1f13ad7dbb77292c72b1347dc0",
+      "title": "Same stack. Different lunch.",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A092.jpg"
+      ],
+      "selectionOrder": 36
+    },
+    {
+      "id": "A091",
+      "sha256": "038e4e2cbe778d18ba18c66da613da94aae4b373cc1685c45dfed939aa64edad",
+      "title": "Two words. Two bowls.",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A091.jpg"
+      ],
+      "selectionOrder": 37
+    },
+    {
+      "id": "A090",
+      "sha256": "05e5c248fb51ea1c278d264143a3cf884ed6fcb1036991680ae473c83851273e",
+      "title": "The canteen stack",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A090.jpg"
+      ],
+      "selectionOrder": 38
+    },
+    {
+      "id": "A097",
+      "sha256": "cc290aacadec69b5b8050251bc73c334b5d70deab59820fec3c60eb27ea6ae63",
+      "title": "The carton",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A097.jpg"
+      ],
+      "selectionOrder": 39
+    },
+    {
+      "id": "A105",
+      "sha256": "9cb992b413c21b119b4fb81ef360786a53e01101e51c002038dd27f40fd2eebb",
+      "title": "Interior press trial",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A105.jpg"
+      ],
+      "selectionOrder": 40
+    },
+    {
+      "id": "A114",
+      "sha256": "c3d383deac3ff81828b0ecca4fac941db61ff5da849867619c68c62400698bc3",
+      "title": "Geometric blob wordmark / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A114.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-zowie-1.png",
+        "github/assets/board-read/names-v06/n-zowie-1.png"
+      ],
+      "selectionOrder": 41
+    },
+    {
+      "id": "A115",
+      "sha256": "e94b5c6c7080c56e42ef93a4e39806eacec7ab3f6ccadf612c6f3048b884beb4",
+      "title": "Geometric blob wordmark / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-zowie-01-outlined.svg"
+      ],
+      "selectionOrder": 42
+    },
+    {
+      "id": "A116",
+      "sha256": "21a6c026d7747ee5172a31641168fb6c5522ca7434c854cace84aca8df6c3012",
+      "title": "Hand-cut caps / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A116.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-zowie-2.png",
+        "github/assets/board-read/names-v06/n-zowie-2.png"
+      ],
+      "selectionOrder": 43
+    },
+    {
+      "id": "A124",
+      "sha256": "de67abd1485ee781651b7d8bda99da361aa0f931d56cf391402ba99231ed7d22",
+      "title": "Hand-cut caps / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A124.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-razzle-2.png",
+        "github/assets/board-read/names-v06/n-razzle-2.png"
+      ],
+      "selectionOrder": 44
+    },
+    {
+      "id": "A131",
+      "sha256": "edd582a6a389123e8276c95b5e3d06f0b45a6dfe59159ddc2e27abffd813064a",
+      "title": "Pastel pouch / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-little-wonder-01-outlined.svg"
+      ],
+      "selectionOrder": 45
+    },
+    {
+      "id": "A130",
+      "sha256": "160b8706c0d622318a29aa28802b6aa50d6c5ad6f0176ccf02ed7919ab13312c",
+      "title": "Pastel pouch / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A130.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-little-wonder-1.png",
+        "github/assets/board-read/names-v06/n-little-wonder-1.png"
+      ],
+      "selectionOrder": 46
+    },
+    {
+      "id": "A122",
+      "sha256": "a5f0f221bdde4960ee5cb1cd0c5628997b6992a53cbb02c6d64a2c2e30da6cfe",
+      "title": "Script in ovals / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A122.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-razzle-1.png",
+        "github/assets/board-read/names-v06/n-razzle-1.png"
+      ],
+      "selectionOrder": 47
+    },
+    {
+      "id": "A123",
+      "sha256": "1c329350a2a4075305c6e7e1c901fc2c750455102bed752dea0d14a6b9ea7457",
+      "title": "Script in ovals / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-razzle-01-outlined.svg"
+      ],
+      "selectionOrder": 48
+    },
+    {
+      "id": "A142",
+      "sha256": "3c07185371d3f89a5b195b3bd1990e0e968ba9f49800da73cb04608c11f68394",
+      "title": "Outline letters, interlocked / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A142.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-mingle-1.png",
+        "github/assets/board-read/names-v06/n-mingle-1.png"
+      ],
+      "selectionOrder": 49
+    },
+    {
+      "id": "A143",
+      "sha256": "1e3437c5dd82c45b838985ab6502cd13cf699faef0a1aaa68735ca2da93947ca",
+      "title": "Outline letters, interlocked / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-mingle-01-outlined.svg"
+      ],
+      "selectionOrder": 50
+    },
+    {
+      "id": "A146",
+      "sha256": "7ad98fa70c640258634ee0b13fa6320562792d0f104b7555306638911485cc79",
+      "title": "Warped letters, tone on tone / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A146.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-smoosh-1.png",
+        "github/assets/board-read/names-v06/n-smoosh-1.png"
+      ],
+      "selectionOrder": 51
+    },
+    {
+      "id": "A147",
+      "sha256": "bf0260ffe4f614c81b4f9b0baddaabbbc5b45e4004947ea3b521a2c10e79e0e9",
+      "title": "Warped letters, tone on tone / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-smoosh-01-outlined.svg"
+      ],
+      "selectionOrder": 52
+    },
+    {
+      "id": "A152",
+      "sha256": "2d6ff8c5ba890f6414b596e6601384f512fffff3e3b7f63b396aefaf1ec207c5",
+      "title": "Pastel pouch / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A152.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-cozy-2.png",
+        "github/assets/board-read/names-v06/n-cozy-2.png"
+      ],
+      "selectionOrder": 53
+    },
+    {
+      "id": "A151",
+      "sha256": "604021b4b2910b6855b45aa450ef7b4bce92f5c85285180b27128d06b714fbc3",
+      "title": "Monoline script on red / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-cozy-01-outlined.svg"
+      ],
+      "selectionOrder": 54
+    },
+    {
+      "id": "A150",
+      "sha256": "d9b8d9a09bbd991a7e417e0c1a9dbf8579f4c92171155d1bd7ab26089cd778e9",
+      "title": "Monoline script on red / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A150.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-cozy-1.png",
+        "github/assets/board-read/names-v06/n-cozy-1.png"
+      ],
+      "selectionOrder": 55
+    },
+    {
+      "id": "A155",
+      "sha256": "2d8829158cacae4b58fc84229d41566fe182d50bef6075aa0e006b7ac2267970",
+      "title": "White carton, black gothic / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-cahoots-01-outlined.svg"
+      ],
+      "selectionOrder": 56
+    },
+    {
+      "id": "A156",
+      "sha256": "2277b0be6a55f5f6b29999d97f0ff6747c03f545ccd5baabeff396b29360c8bf",
+      "title": "Condensed serif poster / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A156.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-cahoots-2.png",
+        "github/assets/board-read/names-v06/n-cahoots-2.png"
+      ],
+      "selectionOrder": 57
+    },
+    {
+      "id": "A153",
+      "sha256": "66458ac4a76b53a772d156d48bea41830ddb6509309a4be2688c153df75cfae0",
+      "title": "Pastel pouch / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-cozy-02-outlined.svg"
+      ],
+      "selectionOrder": 58
+    },
+    {
+      "id": "A157",
+      "sha256": "536378986fcfc969a8c548435f195497adc7f42b339356a493bda82d1721ddf1",
+      "title": "Condensed serif poster / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-cahoots-02-outlined.svg"
+      ],
+      "selectionOrder": 59
+    },
+    {
+      "id": "A158",
+      "sha256": "6bb1b3f72a64c584f711f9c1182ddd530c0c4d382606c56709164878dbca78da",
+      "title": "Slab caps, one word a line / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A158.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-one-1.png",
+        "github/assets/board-read/names-v06/n-one-1.png"
+      ],
+      "selectionOrder": 60
+    },
+    {
+      "id": "A160",
+      "sha256": "a01a94fcebbd5b73aee2a903b3583744e7be8e2c3ce2c86f5af240c8b48e1ed3",
+      "title": "White carton, navy wordmark, bowl / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A160.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-one-2.png",
+        "github/assets/board-read/names-v06/n-one-2.png"
+      ],
+      "selectionOrder": 61
+    },
+    {
+      "id": "A159",
+      "sha256": "76caabc40d31a87b46e639b14d961887a805141bf6eac108fd01fe832ccf4080",
+      "title": "Slab caps, one word a line / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-one-01-outlined.svg"
+      ],
+      "selectionOrder": 62
+    },
+    {
+      "id": "A164",
+      "sha256": "f72350ed28e7cdb491b6668dba13d95ddc1379d8551b61d517ed3b7e04d20f96",
+      "title": "White carton, navy wordmark, bowl / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A164.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-caboodle-2.png",
+        "github/assets/board-read/names-v06/n-caboodle-2.png"
+      ],
+      "selectionOrder": 63
+    },
+    {
+      "id": "A163",
+      "sha256": "d7d1d27fece89157fb8a5ee26c96774767e165352450557e672d62b0da04691a",
+      "title": "One-ink notice / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-caboodle-01-outlined.svg"
+      ],
+      "selectionOrder": 64
+    },
+    {
+      "id": "A162",
+      "sha256": "e3f918f3041866ed4650e13de9467355d972c96e84fe6e693053b215da55da60",
+      "title": "One-ink notice / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A162.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-caboodle-1.png",
+        "github/assets/board-read/names-v06/n-caboodle-1.png"
+      ],
+      "selectionOrder": 65
+    },
+    {
+      "id": "A161",
+      "sha256": "e24a2da89987d85feb7227d410772e10949ef631b66ef71d54c202c8c6317e29",
+      "title": "White carton, navy wordmark, bowl / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-one-02-outlined.svg"
+      ],
+      "selectionOrder": 66
+    },
+    {
+      "id": "A165",
+      "sha256": "3c2c32a84cba25c26473d7246637603e07cf586df1a77ecf76393e55d8722cc1",
+      "title": "White carton, navy wordmark, bowl / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-caboodle-02-outlined.svg"
+      ],
+      "selectionOrder": 67
+    },
+    {
+      "id": "A166",
+      "sha256": "b84ad399d9cbdc7c8c4215628664e7b5351133c5a387dee51ff7dde69df4138f",
+      "title": "Green caps and a line bowl / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A166.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-part-parcel-1.png",
+        "github/assets/board-read/names-v06/n-part-parcel-1.png"
+      ],
+      "selectionOrder": 68
+    },
+    {
+      "id": "A167",
+      "sha256": "dd6fa1078793ea9adff4efa2b4f21c6582395d21f723964c21df4dcf5a181ce4",
+      "title": "Green caps and a line bowl / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-part-parcel-01-outlined.svg"
+      ],
+      "selectionOrder": 69
+    },
+    {
+      "id": "A168",
+      "sha256": "50cb2f1373878a7fd8a5c8057a98aeaf14f80f49a7da5496eec80b3a8b83cbc6",
+      "title": "Red label with side columns / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A168.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-part-parcel-2.png",
+        "github/assets/board-read/names-v06/n-part-parcel-2.png"
+      ],
+      "selectionOrder": 70
+    },
+    {
+      "id": "A171",
+      "sha256": "cba5ac3e1d15d27f1c207034e4c54fef7c8c80a46df52ea1c7381f16148ef6c6",
+      "title": "Condensed caps over a bowl / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-pot-twist-01-outlined.svg"
+      ],
+      "selectionOrder": 71
+    },
+    {
+      "id": "A170",
+      "sha256": "f4a579728d7329dc9961c8d4d3c598d0d173c0f51168f62c8ac8d5a98e141cce",
+      "title": "Condensed caps over a bowl / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A170.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-pot-twist-1.png",
+        "github/assets/board-read/names-v06/n-pot-twist-1.png"
+      ],
+      "selectionOrder": 72
+    },
+    {
+      "id": "A169",
+      "sha256": "787794a508f741dfe047b981cef71b4757709d20cd5ee1294147593082acfd87",
+      "title": "Red label with side columns / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-part-parcel-02-outlined.svg"
+      ],
+      "selectionOrder": 73
+    },
+    {
+      "id": "A174",
+      "sha256": "aee7972f6954a494b0504fecd2492ea61fd45c55b92fe6ae71c2a1479e5dbfbd",
+      "title": "Script over fat caps / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A174.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-stir-crazy-1.png",
+        "github/assets/board-read/names-v06/n-stir-crazy-1.png"
+      ],
+      "selectionOrder": 74
+    },
+    {
+      "id": "A175",
+      "sha256": "f38149d76c34e0fbf4803c7e789bdbca278841b7fd93a228b5100f92c34eaeb9",
+      "title": "Script over fat caps / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-stir-crazy-01-outlined.svg"
+      ],
+      "selectionOrder": 75
+    },
+    {
+      "id": "A176",
+      "sha256": "7c8ff22c3c105c41be0383d3b5f21cc455ae4153e1716f0acde38d123d729e4b",
+      "title": "Condensed serif poster / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A176.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-stir-crazy-2.png",
+        "github/assets/board-read/names-v06/n-stir-crazy-2.png"
+      ],
+      "selectionOrder": 76
+    },
+    {
+      "id": "A178",
+      "sha256": "8417822be49cb0307d24803d00d44c9c14f25e5eb49fc1897294feb91eaec927",
+      "title": "Script over fat caps / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A178.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-goody-bag-1.png",
+        "github/assets/board-read/names-v06/n-goody-bag-1.png"
+      ],
+      "selectionOrder": 77
+    },
+    {
+      "id": "A179",
+      "sha256": "64cc43501cc5f4496bdcbb638b7004bf03458bdad4142a2c1248bc127c024dcd",
+      "title": "Script over fat caps / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-goodie-bag-01-outlined.svg"
+      ],
+      "selectionOrder": 78
+    },
+    {
+      "id": "A180",
+      "sha256": "933c68d11a0c169a2fbf0157d249d0a02a31255382eb903d1a5d6249f4e1fd4d",
+      "title": "Checker pack / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A180.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-goody-bag-2.png",
+        "github/assets/board-read/names-v06/n-goody-bag-2.png"
+      ],
+      "selectionOrder": 79
+    },
+    {
+      "id": "A184",
+      "sha256": "f0059b28a45b95602bfb94edbf490f4d64bfb8fe5de27e1c2b331113e70dd953",
+      "title": "Vertical wordmark over a photograph / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A184.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-pot-drop-2.png",
+        "github/assets/board-read/names-v06/n-pot-drop-2.png"
+      ],
+      "selectionOrder": 80
+    },
+    {
+      "id": "A183",
+      "sha256": "9fa40851a34e1bd0eb716dee56b50f6a28c718904aa4e42d9f10c9888d3c4533",
+      "title": "Two-line canning gothic / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-pot-drop-01-outlined.svg"
+      ],
+      "selectionOrder": 81
+    },
+    {
+      "id": "A182",
+      "sha256": "e7c2d6089ccf4a49ab85d9fb6017180ec6e2d3736dfa4965ffae0983e001d7ba",
+      "title": "Two-line canning gothic / original rendered study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A182.png",
+        "mindgut/sandbox/nkdpk_study/names_png/n-pot-drop-1.png",
+        "github/assets/board-read/names-v06/n-pot-drop-1.png"
+      ],
+      "selectionOrder": 82
+    },
+    {
+      "id": "A181",
+      "sha256": "dceb1c6c99d83d5694e3f02183230925951de9dafde5346b1ca79fc8350e5347",
+      "title": "Checker pack / editable vector",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/n-goodie-bag-02-outlined.svg"
+      ],
+      "selectionOrder": 83
+    },
+    {
+      "id": "A060",
+      "sha256": "835f57c7e5ce3c59bd09b123900c6b603421d1d84ed098f3b7b09be697629073",
+      "title": "exec-22ac5980-9856-4bae-9bbf-527094800398",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A060.png",
+        "workspace/generated_images/exec-22ac5980-9856-4bae-9bbf-527094800398.png"
+      ],
+      "selectionOrder": 84
+    },
+    {
+      "id": "A061",
+      "sha256": "e18830ceb18f0f55a441e77658c231629c5b944c3ab4dcf5cd333a7078ad9955",
+      "title": "exec-2aec6203-6ffd-43ba-9e66-dacbe222f8f0",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A061.png",
+        "workspace/generated_images/exec-2aec6203-6ffd-43ba-9e66-dacbe222f8f0.png"
+      ],
+      "selectionOrder": 85
+    },
+    {
+      "id": "A057",
+      "sha256": "4fc1aeeb853dc84fc1c7c580e61a922f5242b99f0bc100c49ec7e8542aaa56d6",
+      "title": "exec-0a50fc86-1568-4cb0-972a-8a249857744c",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A057.png",
+        "workspace/generated_images/exec-0a50fc86-1568-4cb0-972a-8a249857744c.png",
+        "workspace/images/15-dinner.png"
+      ],
+      "selectionOrder": 86
+    },
+    {
+      "id": "A058",
+      "sha256": "e31ac1ba8e2847ea2a785efd567e6b985810d77888b17116bda3488413e7b083",
+      "title": "exec-0d888470-b593-4bbd-8aa6-64131773904e",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A058.png",
+        "workspace/generated_images/exec-0d888470-b593-4bbd-8aa6-64131773904e.png",
+        "workspace/images/11-outer-pack-off.png",
+        "workspace/output/NKP-R2-Hype-v04/assets/raster/generated-outer-pack-off.png"
+      ],
+      "selectionOrder": 87
+    },
+    {
+      "id": "A059",
+      "sha256": "01f06f8a44b8154f088e5b644447ba6c98219bb45c039e1447b26a95cf5b8ede",
+      "title": "exec-109da0ab-8d38-4db1-867a-79244e2dc638",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A059.png",
+        "workspace/generated_images/exec-109da0ab-8d38-4db1-867a-79244e2dc638.png"
+      ],
+      "selectionOrder": 88
+    },
+    {
+      "id": "A063",
+      "sha256": "5689af9ebd65fe1cd0928454923723e0e5fd8e812355bd0eb262456c50f39ab6",
+      "title": "exec-69d4cc77-095e-4c1c-bd1d-64c112d0887f",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A063.png",
+        "workspace/generated_images/exec-69d4cc77-095e-4c1c-bd1d-64c112d0887f.png"
+      ],
+      "selectionOrder": 89
+    },
+    {
+      "id": "A062",
+      "sha256": "a6610df39f448c44d5ec81804f11aeb1f82b0ea6b097c7dd1edf06c9ab9de0b3",
+      "title": "exec-2e2ebaea-9748-4a74-8fc9-52e9834cdd47",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A062.png",
+        "workspace/generated_images/exec-2e2ebaea-9748-4a74-8fc9-52e9834cdd47.png",
+        "workspace/images/08-first-lid-lift.png"
+      ],
+      "selectionOrder": 90
+    },
+    {
+      "id": "A066",
+      "sha256": "54fdead6239302b1a73f910d9374b65cf2d76307b18ea29e57d5399ebdf0dff1",
+      "title": "exec-d75b3b4f-985c-4fc0-afda-cb6eb28aa4a6",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A066.png",
+        "workspace/generated_images/exec-d75b3b4f-985c-4fc0-afda-cb6eb28aa4a6.png",
+        "workspace/images/07-closed-mailer.png"
+      ],
+      "selectionOrder": 91
+    },
+    {
+      "id": "A067",
+      "sha256": "3437d134b5acdeaa53794c1d3734ea4b6ced528c48bdfd034034a3c1a0dd0353",
+      "title": "exec-ef53ed6f-564f-4a89-a96b-47e540dd8118",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A067.png",
+        "workspace/generated_images/exec-ef53ed6f-564f-4a89-a96b-47e540dd8118.png"
+      ],
+      "selectionOrder": 92
+    },
+    {
+      "id": "A065",
+      "sha256": "a65c168d962415f7811f205a1b347147060e97c1059e1dedd79c20a7c0080ed9",
+      "title": "exec-c9eb8863-a321-47c2-a70c-c7ec9ff170ac",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A065.png",
+        "workspace/generated_images/exec-c9eb8863-a321-47c2-a70c-c7ec9ff170ac.png",
+        "workspace/images/10-attached-accordion.png"
+      ],
+      "selectionOrder": 93
+    },
+    {
+      "id": "A064",
+      "sha256": "1758123bb1dbfcbbaa0d3139ae5de53b9fb94afb1650dff88c8a5ae5de1dc7b4",
+      "title": "exec-a3f33ba2-69ab-44de-a9ab-810cdaac6557",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A064.png",
+        "workspace/generated_images/exec-a3f33ba2-69ab-44de-a9ab-810cdaac6557.png",
+        "workspace/images/09-open-mailer.png"
+      ],
+      "selectionOrder": 94
+    },
+    {
+      "id": "A216",
+      "sha256": "f8cad95da6b64810f6d2c762c30bd0f31196732f63c8e795a4b8b5fc13af7b97",
+      "title": "Early attached accordion flat instruction artwork",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/early-accordion-type-original-v03.png",
+        "workspace/sources/accordion-type.png"
+      ],
+      "selectionOrder": 95
+    },
+    {
+      "id": "A215",
+      "sha256": "a72820626e5c05b09d2d4cd64b29aaf3364e8716be25a3abf23ffafd5a33c1dd",
+      "title": "Early yellow mailer flat lettering master",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/early-type-master-original-v03.png",
+        "workspace/sources/type-master.png"
+      ],
+      "selectionOrder": 96
+    },
+    {
+      "id": "A068",
+      "sha256": "8749a88c07137fe6b3f297bfeb75b7999cf77b3abb117fffcee812612bd31217",
+      "title": "exec-026e6747-1f7a-4924-9e10-31c25ba423a8",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A068.png",
+        "workspace/generated_images/exec-026e6747-1f7a-4924-9e10-31c25ba423a8.png"
+      ],
+      "selectionOrder": 97
+    },
+    {
+      "id": "A071",
+      "sha256": "9f12d3ed7b2ca64ed299cab48aaa190f040e03f213716e51a8bb044ef3e234c5",
+      "title": "exec-319a2e42-b5e3-4708-876f-40f0e57f51b2",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A071.png",
+        "workspace/generated_images/exec-319a2e42-b5e3-4708-876f-40f0e57f51b2.png"
+      ],
+      "selectionOrder": 98
+    },
+    {
+      "id": "A073",
+      "sha256": "8a9c26856b1259295e41a9181cbaf46ecbba8aab7b559f5d6ad27aa51e58f996",
+      "title": "exec-444a2034-cebc-4466-834d-e818037febe0",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A073.png",
+        "workspace/generated_images/exec-444a2034-cebc-4466-834d-e818037febe0.png",
+        "workspace/images/14-first-stir.png"
+      ],
+      "selectionOrder": 99
+    },
+    {
+      "id": "A069",
+      "sha256": "69f8c17ed0e4c66eccbe4956ba34981ed22c667a95c1fe90a385e4e7e5425536",
+      "title": "exec-200a0d9e-6c5d-4157-96c0-c7d202226149",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A069.png",
+        "workspace/generated_images/exec-200a0d9e-6c5d-4157-96c0-c7d202226149.png"
+      ],
+      "selectionOrder": 100
+    },
+    {
+      "id": "A076",
+      "sha256": "d85c18318a60782331f2439dfd9bc49fdef0eaa4f67880f538c5f572f990d1a1",
+      "title": "exec-65b97e3a-d021-401e-8caf-b963823b4293",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A076.png",
+        "workspace/generated_images/exec-65b97e3a-d021-401e-8caf-b963823b4293.png"
+      ],
+      "selectionOrder": 101
+    },
+    {
+      "id": "A077",
+      "sha256": "b9605e4917d218f4927281adb988a7e0563ed30918e8935d7260f05bd6257f82",
+      "title": "exec-7e395d12-db90-4eca-b304-a4b1e0a49de5",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/A077.png",
+        "workspace/generated_images/exec-7e395d12-db90-4eca-b304-a4b1e0a49de5.png"
+      ],
+      "selectionOrder": 102
+    },
+    {
+      "id": "A203",
+      "sha256": "58e8eae3a4acc04369264581499a0531daffa2ab08917c1a357d939354e2d9b6",
+      "title": "BOWL FIRST / editable construction",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/demo-v07-1-construction-v02.svg"
+      ],
+      "selectionOrder": 103
+    },
+    {
+      "id": "A210",
+      "sha256": "d80c997c5c84142d47329b2f1782fe288fa37fbbf6e804bbbd8dd5a17871e6f9",
+      "title": "DROP IT IN / original textured study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/demo-v07-2-original-v02.png"
+      ],
+      "selectionOrder": 104
+    },
+    {
+      "id": "A204",
+      "sha256": "33bdb4c93b1ca65e9c5c979e8eec9f96d15dd618de1e4ae61a0e3a39efafdb63",
+      "title": "DROP IT IN / editable construction",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/demo-v07-2-construction-v02.svg"
+      ],
+      "selectionOrder": 105
+    },
+    {
+      "id": "A209",
+      "sha256": "0686b8aab5ed6e44a1f67e5816bc244b65e37ddc2444e07d005eb27187f1a716",
+      "title": "BOWL FIRST / original textured study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/demo-v07-1-original-v02.png"
+      ],
+      "selectionOrder": 106
+    },
+    {
+      "id": "A211",
+      "sha256": "4e5e0289d7f96d10a51026f4d0fff56412d738487947f88b1459285a977c2bd6",
+      "title": "IT MELTS / original textured study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/demo-v07-3-original-v02.png"
+      ],
+      "selectionOrder": 107
+    },
+    {
+      "id": "A202",
+      "sha256": "71630470f1ade48d0af6419b6e6d33de1ef9bff400893c01f6a0ebe551603394",
+      "title": "Carton top flap / bag zip header instruction schematic",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/r2-handling-flap-v02.svg"
+      ],
+      "selectionOrder": 108
+    },
+    {
+      "id": "A201",
+      "sha256": "fa85664c40d5871ad542bb20b3fce3879cf29e963c60fb5b0060a39095fbad67",
+      "title": "Front-of-pack carton and barrier-bag schematics",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/r2-front-pack-schematic-v02.svg"
+      ],
+      "selectionOrder": 109
+    },
+    {
+      "id": "A200",
+      "sha256": "ca5a6810b00b3d118fa4b2d18b00a619c716f5e439623a8ab1057bb14bb4f9c6",
+      "title": "Serve",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/r2-prep-3.svg"
+      ],
+      "selectionOrder": 110
+    },
+    {
+      "id": "A207",
+      "sha256": "735e778a466959c953a20a524fc623359c14fbbdbc91a70fcea1c305191d5132",
+      "title": "DROP IT IN / editable construction",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/demo-v09-2-construction-v02.svg"
+      ],
+      "selectionOrder": 111
+    },
+    {
+      "id": "A214",
+      "sha256": "fa8b6f6a43afefce646c845c0b516a32767b654009ce2a99b18649c6a93fe54e",
+      "title": "IT MELTS / original textured study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/demo-v09-3-original-v02.png"
+      ],
+      "selectionOrder": 112
+    },
+    {
+      "id": "A208",
+      "sha256": "f7f60d058bd5e912ce213ce93b76a1572610b5506fc0bae4d7b641300975214e",
+      "title": "IT MELTS / editable construction",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/demo-v09-3-construction-v02.svg"
+      ],
+      "selectionOrder": 113
+    },
+    {
+      "id": "A198",
+      "sha256": "33a6625fab97ae1393040e7f8fc110387ad22df093a0bcec97c3ffaae7030728",
+      "title": "Boil",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/r2-prep-1.svg"
+      ],
+      "selectionOrder": 114
+    },
+    {
+      "id": "A212",
+      "sha256": "a0501fab6787e26635c8be14d6848529607725f392f1ba1b8c19db18bbf6e065",
+      "title": "BOWL FIRST / original textured study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/demo-v09-1-original-v02.png"
+      ],
+      "selectionOrder": 115
+    },
+    {
+      "id": "A213",
+      "sha256": "632deb132d7f53c7aabd7995d396473145354457f33fb6ac6bdbbae9af8a4639",
+      "title": "DROP IT IN / original textured study",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/renders/demo-v09-2-original-v02.png"
+      ],
+      "selectionOrder": 116
+    },
+    {
+      "id": "A206",
+      "sha256": "f8a6bb826d4448b8d85291211de7d86fcfd15150793bad82ab5b0043a4439cc7",
+      "title": "BOWL FIRST / editable construction",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/demo-v09-1-construction-v02.svg"
+      ],
+      "selectionOrder": 117
+    },
+    {
+      "id": "A205",
+      "sha256": "64c649664a13255c70272bd3fc36e5aa9f144541fc7809540b39aa0b3bcf4619",
+      "title": "IT MELTS / editable construction",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/demo-v07-3-construction-v02.svg"
+      ],
+      "selectionOrder": 118
+    },
+    {
+      "id": "A199",
+      "sha256": "4b1f777a3ddfe766474ccfdb579b942d5daec527a50b0bd740a0d1f3b511f7a8",
+      "title": "Drop in whole",
+      "aliases": [
+        "workspace/output/illustrator-master-v01-recovered/assets/vectors/r2-prep-2.svg"
+      ],
+      "selectionOrder": 119
+    },
+    {
+      "id": "IMG-175478A88E18",
+      "sha256": "175478a88e18fc80925ead4641e66eaf5f25b494ccbabacfad290c0b3923f1d2",
+      "title": "names sheet 1",
+      "aliases": [
+        "mindgut/sandbox/nkdpk_study/names_sheet_1.jpg"
+      ],
+      "selectionOrder": 120
+    },
+    {
+      "id": "IMG-ED3A71E874FA",
+      "sha256": "ed3a71e874fa8754fe54795252ac21c12e5b6b17c6b869b42e633814a7d393fc",
+      "title": "names sheet 2",
+      "aliases": [
+        "mindgut/sandbox/nkdpk_study/names_sheet_2.jpg"
+      ],
+      "selectionOrder": 121
+    },
+    {
+      "id": "IMG-944CDE63CD01",
+      "sha256": "944cde63cd01b238e0b4b5841e8c82f474bfe850defdf3e1ae2344d7f941cf01",
+      "title": "generated outer pack off neutral v02",
+      "aliases": [
+        "workspace/output/NKP-R2-Hype-v04/assets/raster/generated-outer-pack-off-neutral-v02.png"
+      ],
+      "selectionOrder": 122
+    },
+    {
+      "id": "IMG-27CB89259A0D",
+      "sha256": "27cb89259a0dec01ea5d59fc403814bd4abbe3bf7e38a874c5ccacf737a15eb1",
+      "title": "gosh folio scene v01",
+      "aliases": [
+        "workspace/output/NKP-R2-Hype-v04/assets/raster/gosh-folio-scene-v01.png"
+      ],
+      "selectionOrder": 123
+    },
+    {
+      "id": "IMG-03E1D71C7147",
+      "sha256": "03e1d71c7147c6add5da791275c7ecaef48dc633b0c33f64c6c59e67da260d62",
+      "title": "Reference 308",
+      "aliases": [
+        "github/assets/board-read/plates/308.jpg"
+      ],
+      "selectionOrder": 124
+    },
+    {
+      "id": "IMG-454ABEA90BAF",
+      "sha256": "454abea90bafd94f931b24751614df8582401640b6dddc55dd615e9b96e527fb",
+      "title": "Reference 307",
+      "aliases": [
+        "github/assets/board-read/plates/307.jpg"
+      ],
+      "selectionOrder": 125
+    },
+    {
+      "id": "IMG-B455020A1E18",
+      "sha256": "b455020a1e18f692e03fac0bfe6ae25bd9cd06fc3d8b14f7c87adc89f0311ed7",
+      "title": "One of the world's best restaurants is launching its own coffee delivered to your door",
+      "aliases": [
+        "github/assets/board-read/plates/309.jpg"
+      ],
+      "selectionOrder": 126
+    }
+  ]
+}

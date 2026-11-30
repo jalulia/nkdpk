@@ -129,6 +129,13 @@
   ],
   "sections": [
     {
+      "id": "documents",
+      "num": "",
+      "title": "Documents & uploads",
+      "folder": "hub/",
+      "description": "PDFs, HTML studies and presentations, with owner uploads."
+    },
+    {
       "id": "brief",
       "num": "00",
       "title": "Brief",
@@ -815,9 +822,9 @@
       "section": "work",
       "kind": "collection",
       "status": "current",
-      "title": "Dated work archive · 2026-11-30 v01",
+      "title": "Dated work archive",
       "tagline": "Consolidated snapshot of available work, retaining earlier versions, known source dates and recovery gaps. November 30 is the archive date.",
-      "description": "Consolidated snapshot of available work, retaining earlier versions, known source dates and recovery gaps. November 30 is the archive date.",
+      "description": "Dated snapshots preserve original versions and source gaps. Pieces permanently hidden from the live library remain in archival source records.",
       "date": "2026-11-30",
       "added_by": "Codex",
       "source": {
@@ -848,6 +855,40 @@
         }
       ],
       "capture": "Archive date; individual source dates remain separate."
+    },
+    {
+      "id": "HUB-001",
+      "section": "documents",
+      "kind": "collection",
+      "status": "current",
+      "title": "Documents & uploads",
+      "tagline": "PDFs, HTML studies and presentations.",
+      "description": "Browse dated documents or upload new PDFs, HTML files and presentations using owner access. Each upload keeps its filename, version and source date.",
+      "date": "2026-11-30",
+      "added_by": "Codex",
+      "source": {
+        "name": "NakedPak hub",
+        "url": "hub/index.html"
+      },
+      "note": "I should be able to upload PDFs/html files and presos to the nakedpak hub as well.",
+      "relevance": "Keeps new document editions in the project hub without requiring a Git commit for each upload.",
+      "elements": [],
+      "tags": [
+        "documents",
+        "uploads",
+        "presentations"
+      ],
+      "files": [
+        {
+          "path": "hub/index.html",
+          "caption": "Open documents and uploads"
+        },
+        {
+          "path": "hub/README.md",
+          "caption": "Uploading and owner access"
+        }
+      ],
+      "capture": ""
     }
   ],
   "log": [
@@ -965,6 +1006,16 @@
       "refs": [
         "LIB-001",
         "ARC-001"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Feedback",
+      "text": "Permanently hid the 126 selected pieces from the live image catalog by source identity; retained archival originals. Added later work and persistent PDF, HTML and presentation uploads.",
+      "refs": [
+        "LIB-001",
+        "ARC-001",
+        "HUB-001"
       ]
     }
   ]

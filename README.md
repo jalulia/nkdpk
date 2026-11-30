@@ -2,7 +2,7 @@
 
 Naming, identity and packaging for the US soup and stew launch.
 
-[Open the project index](https://jalulia.github.io/nkdpk/) · [Master image library](https://jalulia.github.io/nkdpk/library/) · [Dated work archive](https://jalulia.github.io/nkdpk/work/)
+[Open the project index](https://jalulia.github.io/nkdpk/) · [Master image library](https://jalulia.github.io/nkdpk/library/) · [Dated work archive](https://jalulia.github.io/nkdpk/work/) · [Documents & uploads](https://jalulia.github.io/nkdpk/hub/)
 
 The public index holds the brief, references, original input requests and activity log. The current client input register, annotated pin catalog and HTML study are in the shared iCloud project folder, `IC BRidge/NkdPk`.
 
@@ -21,6 +21,7 @@ The master image library lets you select pieces, order them, add notes, export a
 | `06-packaging/` | Box and flavor-system rounds |
 | `07-presentations/` | Decks as presented, one dated folder each |
 | `08-handoff/` | Final delivery |
+| `hub/` | PDFs, HTML studies, presentations and owner uploads |
 | `library/` | Master image selector, catalog and browsing previews |
 | `work/` | Dated snapshots, original versions and hash inventories |
 | `_archive/` | Material retired on request |

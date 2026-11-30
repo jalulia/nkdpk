@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>NakedPak / Documents & uploads</title>
+  <link rel="stylesheet" href="../assets/site/manifest.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to documents</a>
+  <div class="hub-shell">
+    <aside class="hub-nav">
+      <a class="wordmark" href="../">NakedPak</a>
+      <nav aria-label="Project navigation"><a href="../">Project index ↗</a><a href="../library/">Master image library ↗</a><a href="../boards/">Visual boards ↗</a><a href="./" aria-current="page">Documents & uploads</a></nav>
+      <button id="owner-access" type="button">Owner access</button>
+      <p id="access-state" class="small">Browse published documents. Owner access is needed to upload.</p>
+    </aside>
+    <main id="main">
+      <header class="hub-mast"><p class="eyebrow">NakedPak / Shared documents</p><h1>Documents<br>& uploads.</h1><p>PDFs, HTML studies and presentation files in one place. Each upload keeps its own version and original file.</p></header>
+      <p id="message" class="message" role="status" aria-live="polite">Loading documents…</p>
+      <section id="owner-panel" class="owner-panel" aria-labelledby="upload-heading" hidden>
+        <div class="section-heading"><div><h2 id="upload-heading">Add to the hub</h2><p>Upload publishes each file here for anyone with this link.</p></div></div>
+        <div id="drop-zone" class="drop-zone"><p>Drop documents here</p><span>PDF, HTML, PowerPoint, OpenDocument or Keynote. Up to 50 MB each.</span><button id="choose-files" type="button">Choose files</button><input id="files" type="file" accept=".pdf,.html,.htm,.ppt,.pptx,.ppsx,.potx,.odp,.key" multiple hidden></div>
+        <p class="upload-help">For HTML, choose a self-contained file with its images and styles included. Local folders and linked companion files are not uploaded.</p>
+        <div id="queue" class="queue"></div>
+        <div id="queue-actions" class="queue-actions" hidden><span id="queue-summary"></span><button id="clear-queue" class="text-button" type="button">Clear completed</button><button id="upload-all" class="primary" type="button">Upload to hub</button></div>
+      </section>
+      <section aria-labelledby="documents-heading">
+        <div class="section-heading documents-heading"><div><h2 id="documents-heading">Published documents</h2><p id="document-count">—</p></div><button id="refresh" class="text-button" type="button">Refresh</button></div>
+        <form id="filters" class="filters" role="search"><label>Find a document<input id="search" type="search" placeholder="Title, filename or version" autocomplete="off"></label><label>Format<select id="format"><option value="">All formats</option><option value="pdf">PDF</option><option value="html">HTML</option><option value="presentation">Presentations</option></select></label><label id="archived-control" class="check-label" hidden><input id="include-archived" type="checkbox">Include archived / pending</label></form>
+        <div id="documents" class="documents"></div>
+        <div id="empty" class="empty" hidden><h3>No documents yet.</h3><p id="empty-copy">Published uploads will appear here. Use Owner access to add the first file.</p></div>
+      </section>
+      <footer><p>The source date describes the work. The upload date records when it entered this hub.</p><p>To select images and assemble a discussion PDF, use the <a href="../library/">master image library</a>.</p></footer>
+    </main>
+  </div>
+  <dialog id="owner-dialog" aria-labelledby="owner-title"><form id="owner-form"><div class="dialog-top"><h2 id="owner-title">Owner access</h2><button id="close-owner" type="button" aria-label="Close owner access">Close ×</button></div><p>Use the private document-hub key or the existing NakedPak visual-boards editing key.</p><label>Editing key<input id="editing-key" type="password" autocomplete="off" spellcheck="false" required></label><label class="check-label"><input id="remember-access" type="checkbox" checked>Remember owner access on this browser</label><p id="owner-error" class="error" role="alert"></p><button id="unlock" class="primary" type="submit">Unlock uploads</button></form></dialog>
+  <dialog id="preview-dialog" class="preview-dialog" aria-labelledby="preview-title"><div class="dialog-top"><div><h2 id="preview-title"></h2><p id="preview-detail"></p></div><button id="close-preview" type="button">Close ×</button></div><iframe id="html-preview" title="HTML document preview" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe><p class="small">HTML runs in an isolated preview. <a id="preview-download">Download the original</a> if a linked resource is unavailable.</p></dialog>
+  <dialog id="archive-dialog" aria-labelledby="archive-title"><form method="dialog"><h2 id="archive-title">Archive this document?</h2><p id="archive-copy"></p><div class="dialog-actions"><button value="cancel">Keep published</button><button value="archive" class="primary">Archive document</button></div></form></dialog>
+  <noscript><p class="noscript">JavaScript is needed to load and upload documents. <a href="../">Return to the project index</a>.</p></noscript>
+</body>
+</html>

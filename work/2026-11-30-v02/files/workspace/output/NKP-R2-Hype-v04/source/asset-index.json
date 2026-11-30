@@ -1,0 +1,686 @@
+[
+  {
+    "path": "assets/raster/generated-outer-pack-off-neutral-v02.png",
+    "type": "raster",
+    "bytes": 2236828,
+    "sha256": "944cde63cd01b238e0b4b5841e8c82f474bfe850defdf3e1ae2344d7f941cf01"
+  },
+  {
+    "path": "assets/raster/generated-portion-over-pot.png",
+    "type": "raster",
+    "bytes": 2068180,
+    "sha256": "6b5cb26c05e91f14ff6a8c25c2344b7e04a3a68beffca1267dd1458d47a43669"
+  },
+  {
+    "path": "assets/raster/gosh-folio-scene-v01.png",
+    "type": "raster",
+    "bytes": 2740752,
+    "sha256": "27cb89259a0dec01ea5d59fc403814bd4abbe3bf7e38a874c5ccacf737a15eb1"
+  },
+  {
+    "path": "assets/raster/lettering/01-gosh-soft-v01.svg.png",
+    "type": "raster",
+    "bytes": 81419,
+    "sha256": "988346cbc1d22effa34688032234cd8790da02fbb9b383b50e81b2dc437857d0"
+  },
+  {
+    "path": "assets/raster/lettering/01-gosh-soft-v02.svg.png",
+    "type": "raster",
+    "bytes": 81289,
+    "sha256": "77871c0b63c307839e30807042d2f736a6112cf1e20a461331d0d6ef1c8cee44"
+  },
+  {
+    "path": "assets/raster/lettering/02-gosh-loud-v01.svg.png",
+    "type": "raster",
+    "bytes": 79922,
+    "sha256": "297a5418a96582464adbee0d4e0c7c8cb54bb6cf4d817aaba4af6d36c8d5d705"
+  },
+  {
+    "path": "assets/raster/lettering/02-gosh-loud-v02.svg.png",
+    "type": "raster",
+    "bytes": 83026,
+    "sha256": "1993cf9f473ea27914a4e175f2fe83e17e58058bcf36dcc69c7730e35f393eac"
+  },
+  {
+    "path": "assets/raster/lettering/02-gosh-loud-v03.svg.png",
+    "type": "raster",
+    "bytes": 82148,
+    "sha256": "c9e5a5daec2a0725a831dff424d4783e9d69b6ef680b079af13e43201cb9ba87"
+  },
+  {
+    "path": "assets/raster/lettering/03-secret-supper-club-v01.svg.png",
+    "type": "raster",
+    "bytes": 136659,
+    "sha256": "d66978166b01bda6cf6749f3a9ab5b81ee855b5a75ca1d73b1707a038b6e1cfc"
+  },
+  {
+    "path": "assets/raster/lettering/03-secret-supper-club-v02.svg.png",
+    "type": "raster",
+    "bytes": 141358,
+    "sha256": "d241cb766d5eda2effa71e20c135bc77da76debcd7d74e98449c52ab38d8ea60"
+  },
+  {
+    "path": "assets/raster/lettering/03-secret-supper-club-v03.svg.png",
+    "type": "raster",
+    "bytes": 140034,
+    "sha256": "c31c454019463f978ab84f0ae8b715d63d216fde4319940f16479804dd811867"
+  },
+  {
+    "path": "assets/raster/lettering/04-secret-supper-club-v01.svg.png",
+    "type": "raster",
+    "bytes": 117878,
+    "sha256": "29def81df1ba92a799442c99aa5dcc89f574d38242fb18e2182f4ccc949f80c9"
+  },
+  {
+    "path": "assets/raster/lettering/04-secret-supper-club-v02.svg.png",
+    "type": "raster",
+    "bytes": 118088,
+    "sha256": "af95e0eeeb1798db3bdbaaf77d316d1b0e583c46d2cecbf7e094d36ad18091a5"
+  },
+  {
+    "path": "assets/raster/lettering/04-secret-supper-club-v03.svg.png",
+    "type": "raster",
+    "bytes": 118017,
+    "sha256": "1458db5f82752f5d7fb74a32f032e064836b7773ffeaaf4f5e17bfc40d6c1395"
+  },
+  {
+    "path": "assets/raster/lettering/small-size-proof-v03.png",
+    "type": "raster",
+    "bytes": 53481,
+    "sha256": "96233d12245dc9a72c9770ce97a3c4a32338d0010eef107ac9b5d084e4e124f3"
+  },
+  {
+    "path": "assets/raster/original-portion-in-hand.jpg",
+    "type": "raster",
+    "bytes": 202085,
+    "sha256": "ff11e2dde7445075f38c3c27309147fa131796392c36a31e3a5d0f508faf4809"
+  },
+  {
+    "path": "assets/raster/original-sheet-chili.jpg",
+    "type": "raster",
+    "bytes": 372760,
+    "sha256": "ee896df481d2ba387f7c9d5a7f0429bcd10966bf246e987361288f1c3039f4a9"
+  },
+  {
+    "path": "assets/raster/original-sheet-gold.jpg",
+    "type": "raster",
+    "bytes": 282036,
+    "sha256": "3e58da7abf95537540d2f1fa1f6c058bb88fc8f707b87c58e51db2bcfadfb735"
+  },
+  {
+    "path": "assets/raster/original-sheet-herb.jpg",
+    "type": "raster",
+    "bytes": 350593,
+    "sha256": "2f3f0a0f9097d2c42537665a7f81990cc926f625bc5e054bd6aaecab77eacc38"
+  },
+  {
+    "path": "assets/raster/ref-clue.jpg",
+    "type": "raster",
+    "bytes": 14649,
+    "sha256": "780195fae6a193de036895ba917edef39c946fe04805aff6eac3e1093deadb4d"
+  },
+  {
+    "path": "assets/raster/ref-garnishh.jpg",
+    "type": "raster",
+    "bytes": 46952,
+    "sha256": "d18cbbe2000a25de26cdfab4bfb7c06a0d89d8715558268efeab539dcd32ad92"
+  },
+  {
+    "path": "assets/raster/ref-lubalin-ok.jpg",
+    "type": "raster",
+    "bytes": 24423,
+    "sha256": "9ae496d48039881fe72295c3f865920f42e78caf4f08bbf53914ef3f703ad226"
+  },
+  {
+    "path": "assets/raster/ref-pasta-social-club.jpg",
+    "type": "raster",
+    "bytes": 42202,
+    "sha256": "17cf34d80c3631fe1244ef3c78904a6272890ce3e4d8077adc2f70b7602be0b4"
+  },
+  {
+    "path": "assets/raster/secret-band-scene-v01.png",
+    "type": "raster",
+    "bytes": 2820236,
+    "sha256": "fe26c4167c364de561e20c0c7025736e191f922789828faad7088a95a643bd64"
+  },
+  {
+    "path": "assets/raster/serving-editorial-v01.png",
+    "type": "raster",
+    "bytes": 2829927,
+    "sha256": "15e9b481c91fe0e5f3dbdd19fc3fac6f988dae1b712cd60e9d46ac8dd266a1ed"
+  },
+  {
+    "path": "assets/raster/serving-study-broth.png",
+    "type": "raster",
+    "bytes": 2184671,
+    "sha256": "dea3f4e72457c9eb8fcc6b212a62cad11b2a12056936490c7e111e1396072b67"
+  },
+  {
+    "path": "assets/raster/serving-study-spoon.png",
+    "type": "raster",
+    "bytes": 1899233,
+    "sha256": "9729c7a5a8698db952a25ab456437c6ad0876efde8f4fbf4c756213cda7b41df"
+  },
+  {
+    "path": "assets/vector/illustration/passing-hands-v01.svg",
+    "type": "editable-vector",
+    "bytes": 762,
+    "sha256": "60925760de26120a0f008f96d566b27dc355e30289de47439daf02372b438bd7"
+  },
+  {
+    "path": "assets/vector/illustration/supper-bowl-v01.svg",
+    "type": "editable-vector",
+    "bytes": 757,
+    "sha256": "59bddd6691e8b59bfeb81049814cf81e3f7c7b67efeb93601192f1bd4aa52834"
+  },
+  {
+    "path": "assets/vector/lettering/01-gosh-soft-v01.svg",
+    "type": "editable-vector",
+    "bytes": 1562,
+    "sha256": "55745c6af2c7427dd658476bebf1f8bb7b238dfae66db25e637bb55826d524df"
+  },
+  {
+    "path": "assets/vector/lettering/01-gosh-soft-v02.svg",
+    "type": "editable-vector",
+    "bytes": 1527,
+    "sha256": "fa17c574c9dc74078ceaa20db8724fe83760cd49a76d24298c93e7223cc50c08"
+  },
+  {
+    "path": "assets/vector/lettering/02-gosh-loud-v01.svg",
+    "type": "editable-vector",
+    "bytes": 1512,
+    "sha256": "5b8c10e221be5c3ad490a81dabe8516159092bd5fe95eaa1e58b4efac201f720"
+  },
+  {
+    "path": "assets/vector/lettering/02-gosh-loud-v02.svg",
+    "type": "editable-vector",
+    "bytes": 1670,
+    "sha256": "88b3bbf46725bb9176bfe00e716a97129cf9d485cb0ede04f155b6406493ae83"
+  },
+  {
+    "path": "assets/vector/lettering/02-gosh-loud-v03.svg",
+    "type": "editable-vector",
+    "bytes": 1789,
+    "sha256": "ab75afd4b2e30e390f94f2387cbbc3cb75f796b6cbe621df5ff490730b635d3d"
+  },
+  {
+    "path": "assets/vector/lettering/03-secret-supper-club-v01.svg",
+    "type": "editable-vector",
+    "bytes": 5043,
+    "sha256": "e06ce64cb9b836c08ecaf2c5c79c9cbe71e87be38c38c938cadfe0f25169e136"
+  },
+  {
+    "path": "assets/vector/lettering/03-secret-supper-club-v02.svg",
+    "type": "editable-vector",
+    "bytes": 4576,
+    "sha256": "0e457aefed13abbbf99580e3b3aec404e842f4ff40668914882e254ea3ba9672"
+  },
+  {
+    "path": "assets/vector/lettering/03-secret-supper-club-v03.svg",
+    "type": "editable-vector",
+    "bytes": 4514,
+    "sha256": "5f9a6e9a99a8deba9c8a1cb3feb069bf9ff8667d531fd4271ed22357f57fc791"
+  },
+  {
+    "path": "assets/vector/lettering/04-secret-supper-club-v01.svg",
+    "type": "editable-vector",
+    "bytes": 4594,
+    "sha256": "fc61649deed23a761317d5142694961500c28d9c992ba1326ef263e11f444aa4"
+  },
+  {
+    "path": "assets/vector/lettering/04-secret-supper-club-v02.svg",
+    "type": "editable-vector",
+    "bytes": 4744,
+    "sha256": "cff1331dfe421ecd1580c705cc35d7ffced4e98867ef9ed96f55be8c126b5888"
+  },
+  {
+    "path": "assets/vector/lettering/04-secret-supper-club-v03.svg",
+    "type": "editable-vector",
+    "bytes": 4684,
+    "sha256": "dda49a6341cdec58a00257f56ba704bc6aa8f5a761cc8f98a49ba6679d91d25b"
+  },
+  {
+    "path": "assets/vector/lettering/README.md",
+    "type": "source-metadata",
+    "bytes": 1350,
+    "sha256": "cf7465568928d2aa44081fb970d41101a5280c1aacef00982139bab5774eb932"
+  },
+  {
+    "path": "assets/vector/lettering/build_lettering.py",
+    "type": "source-metadata",
+    "bytes": 10729,
+    "sha256": "64147778f2b80cf04d41f830c6c24e2091a86b2eb8bbd46a887ea512031507e7"
+  },
+  {
+    "path": "assets/vector/lettering/club-ssc.svg",
+    "type": "editable-vector",
+    "bytes": 4684,
+    "sha256": "dda49a6341cdec58a00257f56ba704bc6aa8f5a761cc8f98a49ba6679d91d25b"
+  },
+  {
+    "path": "assets/vector/lettering/lettering-manifest.json",
+    "type": "source-metadata",
+    "bytes": 3269,
+    "sha256": "55fb08eff2f43bcb57aab35e48a52e356dab5ae40fdf5f8197fc326e7da71598"
+  },
+  {
+    "path": "assets/vector/lettering/loud-gosh.svg",
+    "type": "editable-vector",
+    "bytes": 1789,
+    "sha256": "ab75afd4b2e30e390f94f2387cbbc3cb75f796b6cbe621df5ff490730b635d3d"
+  },
+  {
+    "path": "assets/vector/lettering/nkp_refine_lettering.py",
+    "type": "source-metadata",
+    "bytes": 1380,
+    "sha256": "3108b776b9b1df021092934be2fab522e9dd2bf895f362649b940ace9082c569"
+  },
+  {
+    "path": "assets/vector/lettering/nkp_refine_lettering2.py",
+    "type": "source-metadata",
+    "bytes": 4031,
+    "sha256": "edd0645a510437b19df81ce2126f903c94696ae8487418f01930c09175eef082"
+  },
+  {
+    "path": "assets/vector/lettering/nkp_refine_lettering3.py",
+    "type": "source-metadata",
+    "bytes": 661,
+    "sha256": "f35efde8b5f59603e46a6db7d086131fa436a57853dfce5f25ead867fde428ed"
+  },
+  {
+    "path": "assets/vector/lettering/quiet-gosh.svg",
+    "type": "editable-vector",
+    "bytes": 1527,
+    "sha256": "fa17c574c9dc74078ceaa20db8724fe83760cd49a76d24298c93e7223cc50c08"
+  },
+  {
+    "path": "assets/vector/lettering/secret-ssc.svg",
+    "type": "editable-vector",
+    "bytes": 4514,
+    "sha256": "5f9a6e9a99a8deba9c8a1cb3feb069bf9ff8667d531fd4271ed22357f57fc791"
+  },
+  {
+    "path": "assets/vector/packs/01-sampler-top-v01.svg",
+    "type": "editable-vector",
+    "bytes": 12040,
+    "sha256": "bb249c7d83811ddaa034e676584498a2a456f45654af5d3c67fec7e17c48affa"
+  },
+  {
+    "path": "assets/vector/packs/01-top-01.svg",
+    "type": "editable-vector",
+    "bytes": 1724,
+    "sha256": "a6113720bf26871bc76f83ff96d8f31e77fda75275080cbb86bac530e69e3b9e"
+  },
+  {
+    "path": "assets/vector/packs/01-top-02.svg",
+    "type": "editable-vector",
+    "bytes": 1724,
+    "sha256": "0e4d79f985ade26b812412dc636f819b62691dff36638797438b919f1723c6ca"
+  },
+  {
+    "path": "assets/vector/packs/01-top-03.svg",
+    "type": "editable-vector",
+    "bytes": 1724,
+    "sha256": "b080b62b5698755d3372e293d37327e3fa18ff61a5c0964686787e56e4994bee"
+  },
+  {
+    "path": "assets/vector/packs/01a-flavor-01.svg",
+    "type": "editable-vector",
+    "bytes": 344028,
+    "sha256": "20aa0985bc00ff03cdbd9fc61d07093bdb432ffa3c10843ebee621bdee686249"
+  },
+  {
+    "path": "assets/vector/packs/01a-flavor-02.svg",
+    "type": "editable-vector",
+    "bytes": 332195,
+    "sha256": "b72bc58c209a7084ab6558abccb49d56b854adab1dab655d62cd1bb4db0d743d"
+  },
+  {
+    "path": "assets/vector/packs/01a-flavor-03.svg",
+    "type": "editable-vector",
+    "bytes": 339227,
+    "sha256": "9d2b97dd95f668ce28e898465b28896f1e39e4c285b6a7557409dd2bfd235bc9"
+  },
+  {
+    "path": "assets/vector/packs/01a-side-01.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "ac1fe43428ef2bb16a78f475aefb2311965475ebd1630e71eb14c90b93630259"
+  },
+  {
+    "path": "assets/vector/packs/01a-side-02.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "28adc8b78749b7d7e49a756e1318e7a4de3d2169fcedd5c7bf7673d4033e6a1e"
+  },
+  {
+    "path": "assets/vector/packs/01a-side-03.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "34a8586ab7582559196bc34415f576a6d6fdac8014177091242f0a65c9c99023"
+  },
+  {
+    "path": "assets/vector/packs/01b-flavor-01.svg",
+    "type": "editable-vector",
+    "bytes": 554590,
+    "sha256": "adb27c34bd2b073710dad96959fd83d0b89a9d556c7b80c07c16f8e10dca779f"
+  },
+  {
+    "path": "assets/vector/packs/01b-flavor-02.svg",
+    "type": "editable-vector",
+    "bytes": 572313,
+    "sha256": "19be078ad175f8ddab08ca680764b37a1ed185f9c81e5ebd4560717132feabab"
+  },
+  {
+    "path": "assets/vector/packs/01b-flavor-03.svg",
+    "type": "editable-vector",
+    "bytes": 458377,
+    "sha256": "3635770baa997932a8f81a68aec4c9e8aa130dcedf1d50baa48fefb577dd2a2b"
+  },
+  {
+    "path": "assets/vector/packs/01b-side-01.svg",
+    "type": "editable-vector",
+    "bytes": 519530,
+    "sha256": "4bbf175b9daf7e2c35990dbc681644f65bbf6d83c526de97a66a0821251e3b72"
+  },
+  {
+    "path": "assets/vector/packs/01b-side-02.svg",
+    "type": "editable-vector",
+    "bytes": 549086,
+    "sha256": "509f8b8b4139daef3961a8ee5a4b3999e866a09128ab94f6ad085310d312e9dd"
+  },
+  {
+    "path": "assets/vector/packs/01b-side-03.svg",
+    "type": "editable-vector",
+    "bytes": 428118,
+    "sha256": "9e43431ceb5519947bc0aa24701038b1b92b78e7ab52c4abbd9d007b5c0624ec"
+  },
+  {
+    "path": "assets/vector/packs/02-sampler-top-v01.svg",
+    "type": "editable-vector",
+    "bytes": 12302,
+    "sha256": "169571a125acb76e4d347c5c58af24267632936f3c78c41ceafd5a8f1e2d65c5"
+  },
+  {
+    "path": "assets/vector/packs/02-top-01.svg",
+    "type": "editable-vector",
+    "bytes": 1986,
+    "sha256": "b00973970e95918a05146a5933d64a844d1d285b03e477369cc96487b05541d9"
+  },
+  {
+    "path": "assets/vector/packs/02-top-02.svg",
+    "type": "editable-vector",
+    "bytes": 1986,
+    "sha256": "7680f84cd8abe7a60918ad02e09f662656b9b5b689b2768070c98718c50868b9"
+  },
+  {
+    "path": "assets/vector/packs/02-top-03.svg",
+    "type": "editable-vector",
+    "bytes": 1986,
+    "sha256": "7ea568fabb004ea5adf429cc3d7737ad78b277dd37acb4eb5751cc38fa28e157"
+  },
+  {
+    "path": "assets/vector/packs/02a-flavor-01.svg",
+    "type": "editable-vector",
+    "bytes": 2590362,
+    "sha256": "eaddd3750263e2d247b793d7a353efb54bcfa23490a9d6b030a7c20110e606e2"
+  },
+  {
+    "path": "assets/vector/packs/02a-flavor-02.svg",
+    "type": "editable-vector",
+    "bytes": 2584719,
+    "sha256": "7a5905eed70f92c6b04523561f4a7faa265ef744d0b9ae69b2fe598ab9f393eb"
+  },
+  {
+    "path": "assets/vector/packs/02a-flavor-03.svg",
+    "type": "editable-vector",
+    "bytes": 2589007,
+    "sha256": "ca31c75f6af9c619b651bb2aa7f9415749621682078557c0d8c514648f9eb06e"
+  },
+  {
+    "path": "assets/vector/packs/02a-side-01.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "ac1fe43428ef2bb16a78f475aefb2311965475ebd1630e71eb14c90b93630259"
+  },
+  {
+    "path": "assets/vector/packs/02a-side-02.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "28adc8b78749b7d7e49a756e1318e7a4de3d2169fcedd5c7bf7673d4033e6a1e"
+  },
+  {
+    "path": "assets/vector/packs/02a-side-03.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "34a8586ab7582559196bc34415f576a6d6fdac8014177091242f0a65c9c99023"
+  },
+  {
+    "path": "assets/vector/packs/02b-flavor-01.svg",
+    "type": "editable-vector",
+    "bytes": 2975284,
+    "sha256": "87834f28b0846be9b77a26a31be643cb551f9c6d22c83c0164b70543ac540846"
+  },
+  {
+    "path": "assets/vector/packs/02b-flavor-02.svg",
+    "type": "editable-vector",
+    "bytes": 2968984,
+    "sha256": "4f2c11aa49b343ae7b2efe9ca076c4122d93c4f9507b366d46f8fe0fe3d8c200"
+  },
+  {
+    "path": "assets/vector/packs/02b-flavor-03.svg",
+    "type": "editable-vector",
+    "bytes": 2972614,
+    "sha256": "4bca5fb63c5a2e128eb6edcd05f80697c842296701db97c8154bdfc940a9fde1"
+  },
+  {
+    "path": "assets/vector/packs/02b-side-01.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "ac1fe43428ef2bb16a78f475aefb2311965475ebd1630e71eb14c90b93630259"
+  },
+  {
+    "path": "assets/vector/packs/02b-side-02.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "28adc8b78749b7d7e49a756e1318e7a4de3d2169fcedd5c7bf7673d4033e6a1e"
+  },
+  {
+    "path": "assets/vector/packs/02b-side-03.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "34a8586ab7582559196bc34415f576a6d6fdac8014177091242f0a65c9c99023"
+  },
+  {
+    "path": "assets/vector/packs/03-sampler-top-v01.svg",
+    "type": "editable-vector",
+    "bytes": 15005,
+    "sha256": "74b10bdef827149997e79942382b1c00a63e14696f5b76ee7d70b14d79ece6b1"
+  },
+  {
+    "path": "assets/vector/packs/03-top-01.svg",
+    "type": "editable-vector",
+    "bytes": 4689,
+    "sha256": "7a38a7d8b8d876e71c72cbfcbf3faa91c0d86f6f7db97ba23cb809975716e195"
+  },
+  {
+    "path": "assets/vector/packs/03-top-02.svg",
+    "type": "editable-vector",
+    "bytes": 4689,
+    "sha256": "47e899f48107de36f1c6a6eb96d2dd7cdc419f5e918b8990fe80e93fa6b45666"
+  },
+  {
+    "path": "assets/vector/packs/03-top-03.svg",
+    "type": "editable-vector",
+    "bytes": 4689,
+    "sha256": "8fc5387fe9967e410e641f345cf3adc26f2764c3fcd39c412d975ffa0fe1458b"
+  },
+  {
+    "path": "assets/vector/packs/03a-flavor-01.svg",
+    "type": "editable-vector",
+    "bytes": 126579,
+    "sha256": "4b50b5189f806c0920501608ed95c991e352cd82f856b204edd9468fa5e163bc"
+  },
+  {
+    "path": "assets/vector/packs/03a-flavor-02.svg",
+    "type": "editable-vector",
+    "bytes": 114525,
+    "sha256": "2aa175a7fa436b48b041c5568411f02e7e5029ca07ddf2f5deec0ab95549b492"
+  },
+  {
+    "path": "assets/vector/packs/03a-flavor-03.svg",
+    "type": "editable-vector",
+    "bytes": 118455,
+    "sha256": "074ddfc0ec0196bb213e258bdcd97bea259c33b317dedaef07ee369dec7c6c74"
+  },
+  {
+    "path": "assets/vector/packs/03a-side-01.svg",
+    "type": "editable-vector",
+    "bytes": 63020,
+    "sha256": "c3ef64c0219f816c2d1f03ff8e1fed66830d00396f9e472d46f245eff2d93025"
+  },
+  {
+    "path": "assets/vector/packs/03a-side-02.svg",
+    "type": "editable-vector",
+    "bytes": 63020,
+    "sha256": "54e6c57255436aa1b47b9cf83f47deb8bf7c651d5a1c82914b1f2209557b92f0"
+  },
+  {
+    "path": "assets/vector/packs/03a-side-03.svg",
+    "type": "editable-vector",
+    "bytes": 63020,
+    "sha256": "339fea3957eb2eb1714995b92fb84c281d4dc096dcd6ac1f89973c6d73c83477"
+  },
+  {
+    "path": "assets/vector/packs/03b-flavor-01.svg",
+    "type": "editable-vector",
+    "bytes": 79682,
+    "sha256": "ce62912505b266b2dfc6984c8820a5b6c70d58ded1251481082b5ff853c635fe"
+  },
+  {
+    "path": "assets/vector/packs/03b-flavor-02.svg",
+    "type": "editable-vector",
+    "bytes": 68914,
+    "sha256": "5e7a6c1c403d4fc09bb8b00b483c286ba9249d9f7a44f5b648d62a92dcadbc45"
+  },
+  {
+    "path": "assets/vector/packs/03b-flavor-03.svg",
+    "type": "editable-vector",
+    "bytes": 75127,
+    "sha256": "c3b4393000e23d2b060426b6cf08e3238ce859da92c2b6ff5d1f454ad55fe18c"
+  },
+  {
+    "path": "assets/vector/packs/03b-side-01.svg",
+    "type": "editable-vector",
+    "bytes": 63020,
+    "sha256": "c3ef64c0219f816c2d1f03ff8e1fed66830d00396f9e472d46f245eff2d93025"
+  },
+  {
+    "path": "assets/vector/packs/03b-side-02.svg",
+    "type": "editable-vector",
+    "bytes": 63020,
+    "sha256": "54e6c57255436aa1b47b9cf83f47deb8bf7c651d5a1c82914b1f2209557b92f0"
+  },
+  {
+    "path": "assets/vector/packs/03b-side-03.svg",
+    "type": "editable-vector",
+    "bytes": 63020,
+    "sha256": "339fea3957eb2eb1714995b92fb84c281d4dc096dcd6ac1f89973c6d73c83477"
+  },
+  {
+    "path": "assets/vector/packs/04-sampler-top-v01.svg",
+    "type": "editable-vector",
+    "bytes": 15172,
+    "sha256": "ac4343b5448cdab623ac01b8c286f049ced949a95318cc44dd1c22b5543dd6ee"
+  },
+  {
+    "path": "assets/vector/packs/04-top-01.svg",
+    "type": "editable-vector",
+    "bytes": 4856,
+    "sha256": "bd66b2728b0cf0d675188eb493fc2cfe3f64e2af36a2bfae83f91aa23b2dc2d0"
+  },
+  {
+    "path": "assets/vector/packs/04-top-02.svg",
+    "type": "editable-vector",
+    "bytes": 4856,
+    "sha256": "530142a6b28d76afa3545d2a0d36aa75c4fa2f918c8c9399efd6991caa5c0d27"
+  },
+  {
+    "path": "assets/vector/packs/04-top-03.svg",
+    "type": "editable-vector",
+    "bytes": 4856,
+    "sha256": "588a7e39a76b738e6b102489419691295f7fd85d29fc5e5f3097be84a7a45604"
+  },
+  {
+    "path": "assets/vector/packs/04a-flavor-01.svg",
+    "type": "editable-vector",
+    "bytes": 54024,
+    "sha256": "379ef80f1488f9e586a8f26009605fd822e1ec8c1e5ddb06732649e6fcae638b"
+  },
+  {
+    "path": "assets/vector/packs/04a-flavor-02.svg",
+    "type": "editable-vector",
+    "bytes": 47079,
+    "sha256": "226760f03b18663a1684fc9087f2375696130d87f8785c628d15b33898ed0a20"
+  },
+  {
+    "path": "assets/vector/packs/04a-flavor-03.svg",
+    "type": "editable-vector",
+    "bytes": 52163,
+    "sha256": "873cfcfcdbeb7f0b770543e609c18b2b0ae4edb71735d43e3b8ab2c81d2f980a"
+  },
+  {
+    "path": "assets/vector/packs/04a-side-01.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "ac1fe43428ef2bb16a78f475aefb2311965475ebd1630e71eb14c90b93630259"
+  },
+  {
+    "path": "assets/vector/packs/04a-side-02.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "28adc8b78749b7d7e49a756e1318e7a4de3d2169fcedd5c7bf7673d4033e6a1e"
+  },
+  {
+    "path": "assets/vector/packs/04a-side-03.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "34a8586ab7582559196bc34415f576a6d6fdac8014177091242f0a65c9c99023"
+  },
+  {
+    "path": "assets/vector/packs/04b-flavor-01.svg",
+    "type": "editable-vector",
+    "bytes": 3843925,
+    "sha256": "7369523cb980d6e1af52a6f96156fbcdbf983018b97d7c7dd088cca1f983e60a"
+  },
+  {
+    "path": "assets/vector/packs/04b-flavor-02.svg",
+    "type": "editable-vector",
+    "bytes": 3839638,
+    "sha256": "3faf200af2d92d5b34dcc0332ca209e8412e2414f7d42b0e1548ef85e6beeca0"
+  },
+  {
+    "path": "assets/vector/packs/04b-flavor-03.svg",
+    "type": "editable-vector",
+    "bytes": 3845353,
+    "sha256": "1da45fa143657963f51d4b7e2c2de3ce598215e0151c86aea004b95ca5d33924"
+  },
+  {
+    "path": "assets/vector/packs/04b-side-01.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "ac1fe43428ef2bb16a78f475aefb2311965475ebd1630e71eb14c90b93630259"
+  },
+  {
+    "path": "assets/vector/packs/04b-side-02.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "28adc8b78749b7d7e49a756e1318e7a4de3d2169fcedd5c7bf7673d4033e6a1e"
+  },
+  {
+    "path": "assets/vector/packs/04b-side-03.svg",
+    "type": "editable-vector",
+    "bytes": 93976,
+    "sha256": "34a8586ab7582559196bc34415f576a6d6fdac8014177091242f0a65c9c99023"
+  }
+]

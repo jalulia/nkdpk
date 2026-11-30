@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Browse the NakedPak image archive, choose pieces, and assemble a discussion PDF.">
+  <title>NakedPak / Master image library</title>
+  <link rel="stylesheet" href="../assets/site/manifest.css">
+  <link rel="stylesheet" href="./library.css">
+  <script type="module" src="./library.js"></script>
+</head>
+<body>
+  <a class="skip" href="#library-main">Skip to image library</a>
+  <div class="library-shell">
+    <aside class="library-nav" aria-label="Library navigation">
+      <a class="wordmark" href="../">NakedPak</a>
+      <nav>
+        <a href="../">Project index ↗</a>
+        <button id="browse-tab" class="nav-button active" type="button" aria-pressed="true">All pieces <span id="all-count">—</span></button>
+        <button id="selection-tab" class="nav-button" type="button" aria-pressed="false">My selection <span id="selection-count">0</span></button>
+      </nav>
+      <div class="edition"><span>Library edition</span><strong id="edition">Loading…</strong><span id="collection-date"></span></div>
+      <p class="sidebar-note">Original versions stay attached to each piece. Inclusion in this library does not mean a direction is approved.</p>
+    </aside>
+    <main id="library-main">
+      <header class="library-mast">
+        <p class="eyebrow">NakedPak / Working archive</p>
+        <h1>Master image<br>library.</h1>
+        <p class="intro">Find the pieces worth discussing. Select, arrange, add notes, then make one master PDF.</p>
+      </header>
+      <div class="message" id="message" role="status" aria-live="polite">Loading the image catalog…</div>
+      <section id="browse-panel" aria-label="Browse image library">
+        <form class="filters" id="filters" role="search">
+          <label class="search-field">Search the library<input id="search" name="search" type="search" placeholder="Name, direction, version or piece ID" autocomplete="off"></label>
+          <label>Direction<select id="direction" name="direction"><option value="">All directions</option></select></label>
+          <label>Round / version<select id="round" name="round"><option value="">All rounds</option></select></label>
+          <label>Format<select id="type" name="type"><option value="">All formats</option></select></label>
+          <label>Status<select id="status" name="status"><option value="">All statuses</option></select></label>
+        </form>
+        <div class="results-bar"><p id="result-count">— pieces</p><div><button id="clear-filters" class="text-button" type="button">Reset filters</button><button id="select-visible" type="button" disabled>Select these pieces</button></div></div>
+        <div id="asset-grid" class="asset-grid" aria-label="Pieces"></div>
+        <p id="empty-results" class="empty-state" hidden>No pieces match these filters. Try another name or reset the filters.</p>
+      </section>
+      <section id="selection-panel" aria-label="Arrange your selection" hidden>
+        <div class="selection-heading"><div><h2>Your discussion sequence</h2><p>Move pieces into order and leave notes for the conversation.</p></div><button id="clear-selection" class="text-button" type="button">Clear selection</button></div>
+        <label class="title-field" for="pdf-title">PDF title<input id="pdf-title" value="NakedPak / discussion selection" maxlength="180"></label>
+        <div id="selected-list" class="selected-list"></div>
+        <div id="empty-selection" class="empty-state"><h3>Start with a piece.</h3><p>Use the checkboxes in All pieces to collect a discussion sequence.</p><button id="start-browsing" type="button">Browse the library</button></div>
+      </section>
+      <footer class="library-foot"><p>Source dates are shown only when documented. “Date not recorded” is different from the date a piece entered this library.</p><p>Selections save in this browser. Export a selection file to keep a portable copy or send it back for discussion.</p></footer>
+    </main>
+  </div>
+  <div class="selection-dock" aria-label="Selection actions">
+    <button type="button" id="dock-selection" class="dock-count"><strong id="dock-count">0</strong><span>pieces selected</span></button>
+    <div class="dock-actions"><button id="import-selection" type="button">Import selection</button><input id="import-file" type="file" accept="application/json,.json" hidden><button id="export-selection" type="button" disabled>Export selection</button><button id="print-pdf" class="primary" type="button" disabled>Make master PDF ↗</button></div>
+  </div>
+  <dialog id="preview-dialog" aria-labelledby="preview-title">
+    <div class="dialog-head"><p id="preview-id"></p><button id="close-preview" type="button" aria-label="Close image preview">Close ×</button></div>
+    <img id="preview-image" alt="">
+    <div class="dialog-caption"><h2 id="preview-title"></h2><p id="preview-meta"></p><p id="preview-date-evidence"></p><p id="preview-notes"></p><a id="preview-original" target="_blank" rel="noopener">Open original ↗</a></div>
+  </dialog>
+  <div id="print-document" aria-hidden="true"></div>
+  <noscript><p class="noscript">JavaScript is needed to browse and select images. The catalog remains available as <a href="./catalog.json">JSON</a>.</p></noscript>
+</body>
+</html>

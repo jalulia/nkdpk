@@ -1,0 +1,42 @@
+[
+  {
+    "file": "01-gosh-soft-v02.svg",
+    "name": "Gosh / softly",
+    "construction": "Original B\u00e9zier paths. Broad single-storey g with a short recurved descender; oval o has an oblique stress; narrow s waist and squared beak on h. Open counters, slightly overshooting rounds. No typeface scaffold.",
+    "reference": "Clue packaging: https://www.pinterest.com/pin/2392606049710611/",
+    "remaining": "Small-size optical proof and stencil/aperture conversion remain separate studies. Descender makes this a wide rather than square lockup.",
+    "alias": "quiet-gosh.svg",
+    "revision": "Sliced g and s terminals share one angle; h feet shortened and tapered after independent critique.",
+    "render": "../../raster/lettering/01-gosh-soft-v02.svg.png"
+  },
+  {
+    "file": "02-gosh-loud-v03.svg",
+    "name": "Gosh! / aloud",
+    "construction": "Original B\u00e9zier paths. Large open G, low round o, narrow flowing s, high h; curved mass alternates with straight upright strokes. Deliberately uneven letter widths with open counters; ordinary punctuation does not mimic the food. No typeface scaffold.",
+    "reference": "Well&Truly: https://www.pinterest.com/pin/2392606049697839/ and Lubalin OK: https://www.pinterest.com/pin/2392606049710612/",
+    "remaining": "Will need final optical fitting on actual carton sizes. Avoid adding outlines or shadows that close counters.",
+    "alias": "loud-gosh.svg",
+    "revision": "G gained a firm beaked terminal; o widened 10%; s shortened 5%; h shoulder and terminal swept. Positive G/o space was preserved.",
+    "render": "../../raster/lettering/02-gosh-loud-v03.svg.png"
+  },
+  {
+    "file": "03-secret-supper-club-v03.svg",
+    "name": "Secret Supper Club / secret",
+    "construction": "Original narrow uppercase skeleton. Soft bowls, wedge feet, broad open C; three lines with a generous CLUB cadence. Full name stays readable. No typeface scaffold.",
+    "reference": "Full-name hierarchy informed by current club references; secret is expressed in package opening, not hidden letters.",
+    "remaining": "Fine serifs require a production minimum-size proof. This is an exploratory display mark, not an installed font.",
+    "alias": "secret-ssc.svg",
+    "revision": "Original lowercase script supper replaces the middle uppercase line. Its r ends cleanly; full-name serif/script contrast differentiates this from Club.",
+    "render": "../../raster/lettering/03-secret-supper-club-v03.svg.png"
+  },
+  {
+    "file": "04-secret-supper-club-v03.svg",
+    "name": "Secret Supper Club / club",
+    "construction": "Original broad slab skeleton. Strong contrast in bowls and rectangular stems; SECRET follows a shallow arch, SUPPER has a flat steady line, CLUB opens wider. No typeface scaffold.",
+    "reference": "Pasta Social Club: https://www.pinterest.com/pin/2392606049697373/",
+    "remaining": "Heavy slab vocabulary is intentionally a test; independent critique should reject it if it reads too generic nostalgia once paired with imagery.",
+    "alias": "club-ssc.svg",
+    "revision": "Repeated E stem cuts run continuously from cap to baseline. Early S notches removed after critique; top row has a shallow arch.",
+    "render": "../../raster/lettering/04-secret-supper-club-v03.svg.png"
+  }
+]

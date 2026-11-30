@@ -15,3 +15,7 @@ The collection includes historical and withdrawn work. The early yellow NakedPak
 This is an archive of available sources, not a claim that inaccessible packages were recovered. Known source gaps remain recorded alongside the recovered-master materials. Contracts, pricing, personal contact information, credentials and private client financials do not belong in this public repository.
 
 The snapshot date is distinct from a source creation date. Dates unsupported by document content or explicit versioned paths remain unknown; filesystem modification times are not used as provenance.
+
+## 2026-11-30 / v02
+
+[Delta inventory](2026-11-30-v02/inventory.json) records 20 new and 2 changed sources, including the final Hype v04 PDF, editable package and native v03 selects. The public image library contains 540 pieces after hiding the 126-piece selection; the prior catalog and original versions remain preserved.

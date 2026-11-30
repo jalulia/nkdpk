@@ -82,7 +82,7 @@ def build():
     grouped = defaultdict(list)
     for item in manifest['entries']:
         grouped[item['section']].append(item)
-    order = ['inputs', 'notes', 'brief', 'references', 'boards', 'naming', 'presentations']
+    order = ['documents', 'inputs', 'notes', 'brief', 'references', 'boards', 'naming', 'presentations']
     order += [s for s in sections if s not in order]
     blocks = []
     nav = []
@@ -129,7 +129,7 @@ def build():
 <body class="index"><a class="skip" href="#main">Skip to content</a><div class="index-shell">
 <aside><a class="home" href="#top">{title}</a><div class="section-nav"><nav aria-label="Sections">{''.join(nav)}</nav></div>
 {link(REPO, 'Repository ↗')}</aside><main id="main"><header id="top" class="index-mast"><p>ø co. &nbsp; / &nbsp; Project index</p>
-<h1>{title}</h1><p>{esc(manifest['project']['intro'])}</p><p><a href="library/"><strong>Open the Master Image Library</strong></a><br>Select, order and annotate pieces for one discussion PDF. <a href="work/">Browse dated work.</a></p><p><a href="boards/"><strong>Open the Visual Boards</strong></a><br>Three territories, nine boards and nine brand studies.</p></header>{''.join(blocks)}</main></div></body></html>"""
+<h1>{title}</h1><p>{esc(manifest['project']['intro'])}</p><p><a href="library/"><strong>Open the Master Image Library</strong></a><br>Select, order and annotate pieces for one discussion PDF. <a href="work/">Browse dated work.</a></p><p><a href="hub/"><strong>Documents &amp; uploads</strong></a><br>PDFs, HTML studies and presentations.</p><p><a href="boards/"><strong>Open the Visual Boards</strong></a><br>Three territories, nine boards and nine brand studies.</p></header>{''.join(blocks)}</main></div></body></html>"""
     (ROOT / 'index.html').write_text(doc + '\n')
 
 
