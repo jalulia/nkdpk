@@ -5,7 +5,7 @@
     "name": "NakedPak",
     "subtitle": "US consumer brand, name to come",
     "scope": "Brand naming, identity and packaging",
-    "studio": "\u00f8 co.",
+    "studio": "ø co.",
     "client_site": "https://www.nakedpak.com",
     "intro": "Naming, identity and packaging for the US soup and stew launch.",
     "sprint": {
@@ -15,7 +15,7 @@
       "weeks": 6
     },
     "brief_source": {
-      "title": "[INT] NakedPak \u2013 Creative Brief (Naming, Identity & Packaging)",
+      "title": "[INT] NakedPak – Creative Brief (Naming, Identity & Packaging)",
       "date": "2026-11-12",
       "url": "https://docs.google.com/document/d/1713PL9BpD0p5ZK2rTaSbG3Tz165FPtIJ0cLykfQHicw/edit",
       "mirror": "00-brief/brief-2026-11-12.md"
@@ -34,7 +34,7 @@
     {
       "label": "Assignment",
       "headline": "Name, identity and master box for the US direct-to-consumer launch.",
-      "body": "Create the consumer brand name, visual identity and master outer-box packaging for the DTC soup and stew launch (late March). \u201cNakedPak\u201d is the B2B seaweed-film name; \u201cDeserved\u201d was an investor placeholder.",
+      "body": "Create the consumer brand name, visual identity and master outer-box packaging for the DTC soup and stew launch (late March). “NakedPak” is the B2B seaweed-film name; “Deserved” was an investor placeholder.",
       "list": [
         "3 naming territories",
         "Visual identity + guidelines",
@@ -44,7 +44,7 @@
     {
       "label": "Opportunity",
       "headline": "Culinary comfort without plastic or prep.",
-      "body": "Chef-crafted bone-broth and plant-based soups. The seaweed pouch dissolves in boiling water in two minutes, thickening the broth with zero waste and zero plastic contact. Proving people love the \u201cdrop, cook, dissolve\u201d ritual in DTC creates a category of one and unlocks B2B food partners."
+      "body": "Chef-crafted bone-broth and plant-based soups. The seaweed pouch dissolves in boiling water in two minutes, thickening the broth with zero waste and zero plastic contact. Proving people love the “drop, cook, dissolve” ritual in DTC creates a category of one and unlocks B2B food partners."
     },
     {
       "label": "Audience",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Tension",
-      "headline": "Effortless, waste-free comfort food, but \u201ceating the wrapper\u201d sounds like a science experiment.",
+      "headline": "Effortless, waste-free comfort food, but “eating the wrapper” sounds like a science experiment.",
       "body": "Lead with tech and shoppers hesitate. Hide the pouch and they miss the magic of the one-step ritual."
     },
     {
@@ -76,7 +76,7 @@
       "headline": "Read in three seconds.",
       "steps": [
         "Appetizing, food-first brand and flavor call",
-        "Foolproof \u201cdrop, cook, dissolve\u201d ritual",
+        "Foolproof “drop, cook, dissolve” ritual",
         "Clean-ingredient and zero-plastic trust cues"
       ]
     },
@@ -89,8 +89,8 @@
       "label": "Guardrails",
       "headline": "The work should not:",
       "list": [
-        "Lead with \u201cedible packaging\u201d or lab-tech language that makes the meal feel synthetic or experimental",
-        "Look like eco-austerity (beige craft-paper clich\u00e9s) or cheap college instant noodles",
+        "Lead with “edible packaging” or lab-tech language that makes the meal feel synthetic or experimental",
+        "Look like eco-austerity (beige craft-paper clichés) or cheap college instant noodles",
         "Overcomplicate the prep story; the ritual must read in three seconds",
         "Wait on final recipes or exact box dimensions; build on FPO dimensions and nutrition panels to hit Dec 18"
       ]
@@ -247,6 +247,20 @@
           "due": "Dec 18"
         }
       ]
+    },
+    {
+      "id": "library",
+      "num": "09",
+      "title": "Master image library",
+      "folder": "library/",
+      "description": "Select and sequence pieces for one discussion PDF."
+    },
+    {
+      "id": "work",
+      "num": "10",
+      "title": "Dated work archive",
+      "folder": "work/",
+      "description": "Versioned originals, provenance and recovery gaps."
     }
   ],
   "entries": [
@@ -259,7 +273,7 @@
       "date": "2026-11-13",
       "added_by": "Julia",
       "source": {
-        "name": "Google Doc (\u00f8 co. shared drive)",
+        "name": "Google Doc (ø co. shared drive)",
         "url": "https://docs.google.com/document/d/1713PL9BpD0p5ZK2rTaSbG3Tz165FPtIJ0cLykfQHicw/edit"
       },
       "files": [
@@ -321,7 +335,7 @@
       "elements": [
         {
           "label": "Opener",
-          "text": "Name, an em dash, then a one-line repositioning: \u201cA Pinch Of \u2014 Redefining ready-to-heat meals.\u201d Set at text size above the hero, not as a giant headline.",
+          "text": "Name, an em dash, then a one-line repositioning: “A Pinch Of — Redefining ready-to-heat meals.” Set at text size above the hero, not as a giant headline.",
           "fig": 1
         },
         {
@@ -341,12 +355,12 @@
         },
         {
           "label": "Related cases",
-          "text": "Four-up cards: bold \u201cName \u2014 tagline.\u201d running straight into a gray description.",
+          "text": "Four-up cards: bold “Name — tagline.” running straight into a gray description.",
           "fig": 4
         },
         {
           "label": "Type",
-          "text": "One neutral grotesk (Suisse Int\u2019l) for every line of site text; the serif logotype is the only brand voice on the page."
+          "text": "One neutral grotesk (Suisse Int’l) for every line of site text; the serif logotype is the only brand voice on the page."
         }
       ],
       "tags": [
@@ -535,7 +549,7 @@
       "category": "Moodboards",
       "title": "R1 naming moodboards",
       "tagline": "Three naming territories, each read as a visual territory with three ways in.",
-      "description": "One long scroll. Sam\u2019s three naming territories, each paired with a visual territory and three ways in: 9 boards, 106 pins from the nkdpk board, each used once. Editable in place from the owner\u2019s browser.",
+      "description": "One long scroll. Sam’s three naming territories, each paired with a visual territory and three ways in: 9 boards, 106 pins from the nkdpk board, each used once. Editable in place from the owner’s browser.",
       "date": "2026-11-24",
       "added_by": "Claude",
       "source": {
@@ -665,7 +679,7 @@
       "elements": [
         {
           "label": "01 The Sheet",
-          "text": "Herbs, chili and spice set into a clear sheet: the wrapper is the first ingredient you see. Our move: Let the flecks carry each flavor\u2019s color and pattern. In testing, ink printed on the film read as unsafe."
+          "text": "Herbs, chili and spice set into a clear sheet: the wrapper is the first ingredient you see. Our move: Let the flecks carry each flavor’s color and pattern. In testing, ink printed on the film read as unsafe."
         },
         {
           "label": "02 Paper, Windows and Cutouts",
@@ -673,11 +687,11 @@
         },
         {
           "label": "03 Hot Pocket",
-          "text": "Read it as comfort made modern, not as the box: a wrapped, no-thought meal from a brand that feels like childhood. Our move: Take retro comfort\u2019s warmth and naming, print it in clean modern color, and skip the distressed vintage finish."
+          "text": "Read it as comfort made modern, not as the box: a wrapped, no-thought meal from a brand that feels like childhood. Our move: Take retro comfort’s warmth and naming, print it in clean modern color, and skip the distressed vintage finish."
         },
         {
           "label": "04 Graza, Sizzle & Drizzle",
-          "text": "You learn the product by saying its name: Sizzle is for cooking, Drizzle is for finishing. Our move: Name the sheet for the job it does in the pot, the way \u201cspice wrapper\u201d came up at the kickoff."
+          "text": "You learn the product by saying its name: Sizzle is for cooking, Drizzle is for finishing. Our move: Name the sheet for the job it does in the pot, the way “spice wrapper” came up at the kickoff."
         },
         {
           "label": "05 Heyday",
@@ -685,15 +699,15 @@
         },
         {
           "label": "06 Lush",
-          "text": "Drop it in water and something worth filming happens. Boil-in-bag rice sets the same habit: drop the portion in, don\u2019t think. Our move: Film a sheet dissolving in one real take. Testers took the current product videos for AI."
+          "text": "Drop it in water and something worth filming happens. Boil-in-bag rice sets the same habit: drop the portion in, don’t think. Our move: Film a sheet dissolving in one real take. Testers took the current product videos for AI."
         },
         {
           "label": "07 Riff",
-          "text": "A chef\u2019s dinner sold like cereal: white carton, a big wordmark, the finished bowl on the front. Our move: Put the finished bowl on the front panel, and draw the wordmark at billboard size first."
+          "text": "A chef’s dinner sold like cereal: white carton, a big wordmark, the finished bowl on the front. Our move: Put the finished bowl on the front panel, and draw the wordmark at billboard size first."
         },
         {
           "label": "08 Rose Delights",
-          "text": "Small, exact boxes where the print comes from the food and the finish does the talking. Our move: Turn each flavor\u2019s sheet into its box front, and let emboss and gloss carry the premium."
+          "text": "Small, exact boxes where the print comes from the food and the finish does the talking. Our move: Turn each flavor’s sheet into its box front, and let emboss and gloss carry the premium."
         },
         {
           "label": "09 Wobble",
@@ -705,7 +719,7 @@
         },
         {
           "label": "11 Lazy Food",
-          "text": "One pot, zero effort, said with one huge word and a pouch you can\u2019t miss. Our move: Pick one word per flavor and set it as large as the panel allows."
+          "text": "One pot, zero effort, said with one huge word and a pouch you can’t miss. Our move: Pick one word per flavor and set it as large as the panel allows."
         }
       ],
       "tags": [
@@ -756,6 +770,84 @@
         }
       ],
       "capture": ""
+    },
+    {
+      "id": "LIB-001",
+      "section": "library",
+      "kind": "collection",
+      "status": "current",
+      "title": "Master image library",
+      "tagline": "Browse the available artwork by direction and round; select, reorder and annotate pieces for a discussion PDF. Selection files retain IDs and source hashes.",
+      "description": "Browse the available artwork by direction and round; select, reorder and annotate pieces for a discussion PDF. Selection files retain IDs and source hashes.",
+      "date": "2026-11-30",
+      "added_by": "Codex",
+      "source": {
+        "name": "Available-source snapshot v01",
+        "url": "library/index.html"
+      },
+      "note": "Please update the nakedpak github with all dated and versioned work. Please also ensure there is a master image library that I can go and check/select pieces to put into one master PDF that we can discuss.",
+      "relevance": "Preserves design history and makes an exact discussion selection possible.",
+      "elements": [],
+      "tags": [
+        "archive",
+        "versions",
+        "image library",
+        "discussion"
+      ],
+      "files": [
+        {
+          "path": "library/index.html",
+          "caption": "Open the image library"
+        },
+        {
+          "path": "library/catalog.json",
+          "caption": "Image catalog and provenance"
+        },
+        {
+          "path": "library/README.md",
+          "caption": "How to select and make a PDF"
+        }
+      ],
+      "capture": "Archive date; individual source dates remain separate."
+    },
+    {
+      "id": "ARC-001",
+      "section": "work",
+      "kind": "collection",
+      "status": "current",
+      "title": "Dated work archive · 2026-11-30 v01",
+      "tagline": "Consolidated snapshot of available work, retaining earlier versions, known source dates and recovery gaps. November 30 is the archive date.",
+      "description": "Consolidated snapshot of available work, retaining earlier versions, known source dates and recovery gaps. November 30 is the archive date.",
+      "date": "2026-11-30",
+      "added_by": "Codex",
+      "source": {
+        "name": "Available-source snapshot v01",
+        "url": "work/index.html"
+      },
+      "note": "Please update the nakedpak github with all dated and versioned work. Please also ensure there is a master image library that I can go and check/select pieces to put into one master PDF that we can discuss.",
+      "relevance": "Preserves design history and makes an exact discussion selection possible.",
+      "elements": [],
+      "tags": [
+        "archive",
+        "versions",
+        "image library",
+        "discussion"
+      ],
+      "files": [
+        {
+          "path": "work/index.html",
+          "caption": "Browse dated and versioned work"
+        },
+        {
+          "path": "work/2026-11-30-v01/inventory.json",
+          "caption": "Archive inventory and source hashes"
+        },
+        {
+          "path": "work/README.md",
+          "caption": "Archive scope and date policy"
+        }
+      ],
+      "capture": "Archive date; individual source dates remain separate."
     }
   ],
   "log": [
@@ -864,6 +956,15 @@
       "text": "Ways In added to Identity: eleven ways in from the product photos, the kickoff references and our additions, 125 images. Editable through the nkdpk-pages service (page ways-in); the service schema now carries elements and move.",
       "refs": [
         "ID-001"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Added",
+      "text": "Consolidated available dated and versioned work; added a master image library with ordered selections, notes and PDF printing. Source gaps and unknown source dates remain explicit.",
+      "refs": [
+        "LIB-001",
+        "ARC-001"
       ]
     }
   ]

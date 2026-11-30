@@ -1,0 +1,29 @@
+{
+  "file": "source://workspace/output/illustrator-master-v01-recovered/NakedPak_Recovered_Artwork_Master_v02_2.ai",
+  "pages": 28,
+  "expected_pages": 28,
+  "assets_checked": 216,
+  "unique_asset_ids_in_pdf": 216,
+  "all_asset_ids_present": true,
+  "raster_mean_abs_error_median": 1.7566426066602274,
+  "warnings": [],
+  "bytes": 738997710,
+  "sha256": "26e27192d51c8d318888e00f9f2a8d218ce6104a568645431f5320d8176e4638",
+  "rasters_compared": 159,
+  "vectors_compared": 57,
+  "raster_mae_max": 4.278654440771937,
+  "vector_mae_median": 1.1590497260851242,
+  "vector_mae_max": 7.046956057369545,
+  "contact_sheet_visually_reviewed": true,
+  "detail_crops_visually_reviewed": [
+    "A201",
+    "A208"
+  ],
+  "native_build_totals": {
+    "artboards": 28,
+    "paths": 6590,
+    "rasters": 177,
+    "placed": 0,
+    "text": 560
+  }
+}

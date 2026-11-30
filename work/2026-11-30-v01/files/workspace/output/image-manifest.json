@@ -1,0 +1,107 @@
+{
+  "01-spoonful.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  },
+  "02-broth-surface.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  },
+  "03-finished-bowl.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  },
+  "04-portion-in-hand.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  },
+  "05-seam-profile.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  },
+  "06-backlit-sheet.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  },
+  "07-closed-mailer.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  },
+  "08-first-lid-lift.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  },
+  "09-open-mailer.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  },
+  "10-attached-accordion.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  },
+  "11-outer-pack-off.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  },
+  "12-portion-over-pot.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  },
+  "13-portion-meets-water.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  },
+  "14-first-stir.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  },
+  "15-dinner.png": {
+    "pixels": [
+      1536,
+      1024
+    ],
+    "kind": "generated concept photograph"
+  }
+}

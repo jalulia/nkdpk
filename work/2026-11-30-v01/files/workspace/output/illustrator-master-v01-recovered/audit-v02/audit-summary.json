@@ -1,0 +1,45 @@
+{
+  "manifest": "source://workspace/output/illustrator-master-v01-recovered/manifest-v03.json",
+  "manifest_sha256": "118b7514835b39b5eb87e475bf93ab06a86c9261e2473909483891462f817493",
+  "artboards": 28,
+  "asset_count": 216,
+  "type_counts": {
+    "raster": 159,
+    "vector": 57
+  },
+  "hash_failures": [],
+  "missing_files": [],
+  "raster_dimension_failures": [],
+  "outside_artboard": [],
+  "duplicate_ids": [],
+  "duplicate_content": [],
+  "svg_external_dependencies": [],
+  "source_parent_counts": {
+    "source://workspace/generated_images": 88,
+    "source://mindgut/sandbox/nkdpk_study/names_png": 46,
+    "source://mindgut/sandbox/nkdpk_study": 52,
+    "source://downloads": 17,
+    "source://workspace/sources": 2,
+    "source://mindgut/NakedPak/2026-11-24-board-read-v09": 6,
+    "source://mindgut/NakedPak": 5
+  },
+  "raster_source_coverage": {
+    "authored generated render: True": 88,
+    "selected render alias: True": 15,
+    "flat master or external reference: True": 2,
+    "flat master or external reference: False": 4,
+    "v06 name render: True": 46,
+    "v06 archive name render: True": 46,
+    "extracted Second Sitting/Cut Stock render: True": 17,
+    "extracted Second Sitting/Cut Stock render: False": 1
+  },
+  "issues": [],
+  "source_gaps": [
+    "NakedPak_Lettering_Studio_v01_Source.zip",
+    "NakedPak_Name_Renders_v01.zip",
+    "NakedPak_Editable_Source.zip",
+    "NakedPak_Master_Earlier_Explorations_Sources.zip",
+    "NakedPak_Studio_v05_Source.zip",
+    "Other earlier source archives listed in SOURCE_GAPS.md"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "renderer": "Installed Google Chrome headless; isolated /tmp profile; sRGB; deviceScaleFactor 3; embedded source fonts and original SVG filters",
+  "images": [
+    {
+      "file": "source://workspace/output/illustrator-master-v01-recovered/assets/renders/demo-v07-1-original-v02.png",
+      "source_svg": "source://workspace/output/illustrator-master-v01-recovered/audit-v02/source-svg/demo-v07-1-original.svg",
+      "width": 1200,
+      "height": 1560,
+      "mode": "RGB",
+      "alpha_range": [
+        255,
+        255
+      ],
+      "sha256": "0686b8aab5ed6e44a1f67e5816bc244b65e37ddc2444e07d005eb27187f1a716"
+    },
+    {
+      "file": "source://workspace/output/illustrator-master-v01-recovered/assets/renders/demo-v07-2-original-v02.png",
+      "source_svg": "source://workspace/output/illustrator-master-v01-recovered/audit-v02/source-svg/demo-v07-2-original.svg",
+      "width": 1200,
+      "height": 1560,
+      "mode": "RGB",
+      "alpha_range": [
+        255,
+        255
+      ],
+      "sha256": "d80c997c5c84142d47329b2f1782fe288fa37fbbf6e804bbbd8dd5a17871e6f9"
+    },
+    {
+      "file": "source://workspace/output/illustrator-master-v01-recovered/assets/renders/demo-v07-3-original-v02.png",
+      "source_svg": "source://workspace/output/illustrator-master-v01-recovered/audit-v02/source-svg/demo-v07-3-original.svg",
+      "width": 1200,
+      "height": 1560,
+      "mode": "RGB",
+      "alpha_range": [
+        255,
+        255
+      ],
+      "sha256": "4e5e0289d7f96d10a51026f4d0fff56412d738487947f88b1459285a977c2bd6"
+    },
+    {
+      "file": "source://workspace/output/illustrator-master-v01-recovered/assets/renders/demo-v09-1-original-v02.png",
+      "source_svg": "source://workspace/output/illustrator-master-v01-recovered/audit-v02/source-svg/demo-v09-1-original.svg",
+      "width": 1200,
+      "height": 1560,
+      "mode": "RGB",
+      "alpha_range": [
+        255,
+        255
+      ],
+      "sha256": "a0501fab6787e26635c8be14d6848529607725f392f1ba1b8c19db18bbf6e065"
+    },
+    {
+      "file": "source://workspace/output/illustrator-master-v01-recovered/assets/renders/demo-v09-2-original-v02.png",
+      "source_svg": "source://workspace/output/illustrator-master-v01-recovered/audit-v02/source-svg/demo-v09-2-original.svg",
+      "width": 1200,
+      "height": 1560,
+      "mode": "RGB",
+      "alpha_range": [
+        255,
+        255
+      ],
+      "sha256": "632deb132d7f53c7aabd7995d396473145354457f33fb6ac6bdbbae9af8a4639"
+    },
+    {
+      "file": "source://workspace/output/illustrator-master-v01-recovered/assets/renders/demo-v09-3-original-v02.png",
+      "source_svg": "source://workspace/output/illustrator-master-v01-recovered/audit-v02/source-svg/demo-v09-3-original.svg",
+      "width": 1200,
+      "height": 1560,
+      "mode": "RGB",
+      "alpha_range": [
+        255,
+        255
+      ],
+      "sha256": "fa8b6f6a43afefce646c845c0b516a32767b654009ce2a99b18649c6a93fe54e"
+    }
+  ]
+}

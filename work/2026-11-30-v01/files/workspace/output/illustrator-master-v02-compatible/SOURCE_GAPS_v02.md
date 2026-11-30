@@ -1,0 +1,43 @@
+# Source packages still to recover
+
+The recovered master is incomplete. These saved source packages were identified, but were not ingested because transfer failed. Their contents and duplication have not been assessed.
+
+Priority packages: Lettering Studio v01 Source, Editable Source, Name Renders v01, Master Earlier Explorations Sources, and Studio v05 Source.
+
+- [NakedPak_Lettering_Studio_v01_Source.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-e3fdf601b6948191a36ca704be902e72_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Name_Renders_v01.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-3af4eaff30548191acba26f5e65ba165_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Studio_v05_Source.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-77a583bbb94481918daa5101dadd73e9_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Private_Review_Refresh_v3_Index.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-346232b02c4c8191bb16b4c0e213207f_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Private_Review_Refresh_v3_Sources.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-51a37d635ff8819182f18ccda1cc77cb_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Second_Sitting_R06_Illustrator_Transfer.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-5701f2f82c0c8191abc42f5a13116f5b_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Second_Sitting_R06_Continuation_Source.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-236910700ba08191b395fed2438ff341_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Second_Sitting_Illustrator_Transfer.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-c7e77690590081919d8678f716817ee9_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Private_Review_Refresh_v2_Index.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-6d4ca5bf3f6481919c0340068e1d90e5_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Private_Review_Refresh_v2_Sources.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-0a32e9f6848c8191a329bf8e644e3d11_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [PRIVATE_NakedPak_Hosted_v2_Catalog_Transfer.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-009a354de6e48191aff1ba5e38887e8d_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Cut_Stock_Concept_Art.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-242b001d9a908191a404414f44fe4108_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Master_Earlier_Explorations_Sources.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-a781c84c6fb48191a1107ea67a203748_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Second_Sitting_Source.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-ef4fcd3389848191b81c0260fec7d9ea_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Studio_v04_Source.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-5fa1f565c3cc8191b7af323c1634d65f_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [PRIVATE_NakedPak_Supabase_Transfer.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-1ee04380b4348191a738861c48157407_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Pressed_In_Artwork.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-e34ca3c42b78819193d3cfea3e5b4631_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Off_the_Ground_Artwork.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-e0f5fe48d09081919c9227b182588bb5_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Review_Gallery_Mac.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-57b95d8cf8048191ba5b0a0bfb11a8ff_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Mac_Gallery_Pages.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-4a961fd9bad48191bb1909bad95c3133_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Review_Updates_R06_Studio_v03.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-3ab67eb03504819193f08cefee5d10cf_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Artwork_Recovery_Part_3.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-e3bb7b58c9588191ac234608526617e0_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Artwork_Recovery_Part_2.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-e4852da270748191bb909009af4fbe6b_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Artwork_Recovery_Part_1.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-c39b82d8247c8191963ef778e42d8ccc_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Review_Source_Part_3.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-717f27f88cb48191bcb8c76c1f8a4ea5_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Review_Source_Part_2.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-c887fb2e50e88191b5cadeab13c2071f_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Review_Source_Part_1.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-24195af0c17c8191a6ad35e2f5a5011f_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Packaging_Studio_v03_Kit.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-a1c9a17e3a7c8191ae5f2bc9fb0163fc_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Identity_Studies_R06.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-a80002c8deb481919810510c01e42b0e_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Identity_Studies_R05.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-a8ee46d26a948191b556810e2cfc70c1_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Material_Studio_v02_Kit.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-d804603539c48191bb4668ab1da772fb_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Design_Studio_v01_Assets_Source.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-3ac3452951888191897ba3f6618c5bf5_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Packaging_Lab_Kit.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-3bbf25c32fc88191b4881bc9ca86652d_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Editable_Source.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-14ec91800c588191b1baae4fbf018f64_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Miso_Mushroom_15_Images.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-bbd63a0bfdd481919c2fa8d94037291e_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+- [NakedPak_Overlap_Artwork.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-3854eff4e758819195a9ab5838a42924_5008229c7e6c8191a0740533d41bf37f&account_id=personal)
+
